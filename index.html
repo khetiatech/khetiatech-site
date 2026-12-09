@@ -3,309 +3,382 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KhetiaTech | Reply to every enquiry in minutes</title>
-<meta name="description" content="KhetiaTech builds n8n speed-to-lead and booking systems for UK service businesses: instant replies, owner alerts and polite follow-ups so no enquiry goes cold.">
-<meta property="og:title" content="KhetiaTech | Reply to every enquiry in minutes">
-<meta property="og:description" content="Instant replies, owner alerts and polite follow-ups for UK service businesses.">
+<title>KhetiaTech | Enquiry automation for UK service businesses</title>
+<meta name="description" content="KhetiaTech builds enquiry automation for UK service businesses: an instant reply to every customer, a phone alert to the right person, and polite follow-ups that stop when they book.">
+<link rel="canonical" href="https://www.khetiatech.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.khetiatech.com/">
+<meta property="og:title" content="KhetiaTech | Every enquiry answered in minutes">
+<meta property="og:description" content="Enquiry automation for UK service businesses: instant replies, owner alerts and follow-ups that stop when they book.">
 <meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='7' fill='%23000'/%3E%3Cpath d='M8 6.5v13M8 13l8-6.5M10.5 11l6 8.5' stroke='%2300D9FF' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, precise, premium. IDEA: a dark control room where each enquiry is a beam of light that never goes unanswered.
-   PICTURE: thin diagonal cyan beams travelling along geometric lines at the hero's edges. COLOUR: black field, cyan used sparingly.
-   TYPE: Geist, tight headlines. LAYOUT: generous black space, one idea per section, one column on phones. */
+/* VOICE: calm, exact, premium. IDEA: a dark room where one line of ice-blue light carries each enquiry to the right person.
+   PICTURE: deep black centre, fine diagonal lines and ice-blue light at the edges; one highlight runs the diagonal on entry, then rests.
+   COLOUR: black and near-black, white text, cool grey support, cyan only for actions and the signature light.
+   TYPE: Geist, one scale (13/15/17/20/28-44/42-76). LAYOUT: 1200px grid, generous section rhythm, one column under 760px. */
 :root{
-  --bg:#000;--bg2:#050A0F;--card:#0A1016;--line:rgba(102,229,255,.12);--line2:rgba(102,229,255,.28);
-  --cyan:#00D9FF;--ice:#66E5FF;--hi:#00F0FF;--ink:#fff;--mute:#A1AAB5;
-  --r:14px;--max:1180px;--pad:clamp(20px,5vw,56px);
-  --ease:cubic-bezier(.22,.61,.36,1);--fast:260ms;--enter:800ms;
+  --bg:#000;--bg2:#050A0F;--card:#0A1016;--line:rgba(102,229,255,.11);--line2:rgba(102,229,255,.24);
+  --cyan:#00D9FF;--ice:#66E5FF;--hi:#00F0FF;--ink:#fff;--mute:#A1AAB5;--dim:#6B7682;
+  --t-xs:13px;--t-sm:15px;--t-md:17px;--t-lg:20px;--t-xl:clamp(28px,3.4vw,44px);--t-2xl:clamp(40px,5.8vw,72px);
+  --max:1200px;--pad:clamp(20px,5vw,48px);--sec:clamp(88px,11vw,152px);--r:14px;
+  --ease:cubic-bezier(.22,.61,.36,1);--fast:220ms;--mid:320ms;
   color-scheme:dark;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
-h2{font-size:clamp(30px,4.4vw,50px)}
-p{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-md)/1.6 Geist,Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+h2{font-size:var(--t-xl)}h3{font-size:var(--t-lg);letter-spacing:-.02em;line-height:1.25}
+p{margin:0}a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sec{padding:var(--sec) 0;position:relative}
+.kicker{font-size:var(--t-sm);color:var(--ice);font-weight:500;margin-bottom:18px;display:block}
+.lead{color:var(--mute);font-size:var(--t-lg);line-height:1.55;max-width:600px}
 .mute{color:var(--mute)}
-.accent{color:var(--cyan)}
-:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform var(--fast) var(--ease),box-shadow var(--fast) var(--ease),background var(--fast) var(--ease),border-color var(--fast) var(--ease)}
-.btn-p{background:var(--cyan);color:#001017}
-.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 32px -8px rgba(0,217,255,.6);background:var(--hi)}
-.btn-g{border:1px solid var(--line2);color:var(--ink);background:rgba(255,255,255,.02)}
-.btn-g:hover{transform:translateY(-2px);border-color:var(--ice);box-shadow:0 0 24px -6px rgba(102,229,255,.35)}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:500;font-size:var(--t-sm);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform var(--fast) var(--ease),box-shadow var(--mid) var(--ease),background-color var(--fast),border-color var(--fast),color var(--fast)}
+.btn-p{background:var(--cyan);color:#00141b}
+.btn-p:hover{background:var(--hi);transform:translateY(-1px);box-shadow:0 8px 28px -10px rgba(0,217,255,.7)}
+.btn-g{border-color:var(--line2);color:var(--ink)}
+.btn-g:hover{border-color:rgba(102,229,255,.6);background:rgba(102,229,255,.05);transform:translateY(-1px)}
+.btn:active{transform:translateY(0);transition-duration:80ms}
 .btn svg{width:16px;height:16px;transition:transform var(--fast) var(--ease)}
 .btn:hover svg{transform:translateX(3px)}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity var(--enter) var(--ease),transform var(--enter) var(--ease)}
-.reveal.in{opacity:1;transform:none}
-section{position:relative}
-.sec{padding:clamp(80px,11vw,140px) 0}
-.rule{height:1px;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(14px);transition:opacity 650ms var(--ease),transform 650ms var(--ease)}
+.rv.in{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body class="no-js">
 
 <!-- NAV -->
 <style>
-.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background var(--fast) var(--ease),border-color var(--fast) var(--ease),backdrop-filter var(--fast);border-bottom:1px solid transparent;animation:fadeIn .9s var(--ease) both}
-.nav.scrolled{background:rgba(0,0,0,.62);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:17px}
-.logo svg{width:26px;height:26px}
-.links{display:flex;align-items:center;gap:30px}
-.links a.l{position:relative;text-decoration:none;color:var(--mute);font-size:14.5px;transition:color var(--fast)}
-.links a.l::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform var(--fast) var(--ease)}
-.links a.l:hover{color:var(--ink)}.links a.l:hover::after{transform:scaleX(1)}
-.nav .btn{min-height:40px;padding:0 16px;font-size:14px}
-@media(max-width:760px){.links a.l{display:none}}
-@keyframes fadeIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.nav{position:fixed;inset:0 0 auto;z-index:50;border-bottom:1px solid transparent;transition:background-color var(--mid),border-color var(--mid)}
+.nav.scrolled,.nav.open{background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:var(--t-md)}
+.logo svg{width:26px;height:26px;flex:none}
+.links{display:flex;align-items:center;gap:28px}
+.links a.l{position:relative;text-decoration:none;color:var(--mute);font-size:var(--t-sm);padding:6px 0;transition:color var(--fast)}
+.links a.l::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform var(--mid) var(--ease)}
+.links a.l:hover,.links a.l:focus-visible{color:var(--ink)}.links a.l:hover::after{transform:scaleX(1)}
+.nav .btn{min-height:40px;padding:0 16px}
+.menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;place-items:center}
+.menu span,.menu span::before,.menu span::after{display:block;width:16px;height:1.5px;background:currentColor;border-radius:2px;transition:transform var(--mid) var(--ease),opacity var(--fast)}
+.menu span{position:relative}.menu span::before,.menu span::after{content:"";position:absolute;left:0}
+.menu span::before{top:-5px}.menu span::after{top:5px}
+.nav.open .menu span{background:transparent}.nav.open .menu span::before{transform:translateY(5px) rotate(45deg)}.nav.open .menu span::after{transform:translateY(-5px) rotate(-45deg)}
+@media(max-width:820px){
+  .menu{display:grid}
+  .links{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 24px;background:rgba(0,0,0,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity var(--mid) var(--ease),transform var(--mid) var(--ease),visibility 0s linear var(--mid)}
+  .nav.open .links{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  .links a.l{font-size:var(--t-lg);color:var(--ink);padding:14px 0;border-bottom:1px solid var(--line)}
+  .links a.l::after{display:none}
+  .links .btn{margin-top:18px;min-height:48px}
+}
 </style>
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="KhetiaTech home">
+    <a class="logo" href="#top" aria-label="KhetiaTech, back to top">
       <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x=".5" y=".5" width="25" height="25" rx="7" stroke="rgba(102,229,255,.45)"/><path d="M8 6.5v13M8 13l8-6.5M10.5 11l6 8.5" stroke="#00D9FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       KhetiaTech
     </a>
-    <nav class="links" aria-label="Main">
+    <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a class="l" href="#services">What we build</a>
       <a class="l" href="#how">How it works</a>
       <a class="l" href="#demo">Demo</a>
-      <a class="l" href="#contact">Contact</a>
-      <a class="btn btn-p" href="#try">Try it live</a>
+      <a class="l" href="#process">Process</a>
+      <a class="btn btn-p" href="#contact">Send a test enquiry</a>
     </nav>
   </div>
 </header>
 
+<main>
 <!-- HERO -->
 <style>
-.hero{min-height:100svh;display:grid;place-items:center;overflow:hidden;isolation:isolate;padding:120px 0 90px}
+.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:132px 0 104px}
 .hero .bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
-.glow{position:absolute;border-radius:50%;filter:blur(70px);opacity:0;animation:light 2.4s var(--ease) .3s forwards,breathe 16s ease-in-out 2.7s infinite}
-.g1{width:46vw;height:46vw;left:-22vw;top:-12vw;background:radial-gradient(circle,rgba(0,217,255,.34),transparent 65%)}
-.g2{width:40vw;height:40vw;right:-20vw;bottom:-14vw;background:radial-gradient(circle,rgba(0,240,255,.26),transparent 65%);animation-delay:.6s,3.4s}
-.g3{width:60vw;height:30vw;left:20vw;top:30%;background:radial-gradient(ellipse,rgba(0,140,180,.10),transparent 70%);filter:blur(90px)}
-@keyframes light{to{opacity:1}}
-@keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.72}}
-.beams{position:absolute;inset:0;width:100%;height:100%;opacity:0;animation:light 1.8s var(--ease) .5s forwards}
-.beams .base{stroke:rgba(102,229,255,.10);stroke-width:1}
-.beams .run{stroke:url(#beam);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:140 1400;animation:travel 14s linear infinite}
-.beams .run.b{animation-duration:19s;animation-delay:-6s}
-.beams .run.c{animation-duration:23s;animation-delay:-11s}
-.beams .run.d{animation-duration:17s;animation-delay:-3s}
-@keyframes travel{from{stroke-dashoffset:1540}to{stroke-dashoffset:0}}
-.grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 70% 60% at 50% 45%,transparent 30%,#000 75%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 45%,transparent 30%,#000 75%,transparent 100%);opacity:.35}
-.sweep{position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(102,229,255,.06) 50%,transparent 60%);background-size:300% 100%;animation:sweep 22s ease-in-out infinite}
-@keyframes sweep{0%,70%{background-position:120% 0}100%{background-position:-120% 0}}
-.hero-c{text-align:center;max-width:920px;padding:0 var(--pad)}
-.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(10,16,22,.6);font-size:13.5px;color:var(--mute)}
-.tag i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:pulse 2.6s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.4}}
-.hero h1{font-size:clamp(42px,8vw,96px);letter-spacing:-.045em;margin:26px 0 24px;line-height:1}
-.hero h1 .accent{text-shadow:0 0 40px rgba(0,217,255,.35)}
-.hero .lede{font-size:clamp(17px,1.9vw,20px);color:var(--mute);max-width:640px;margin:0 auto}
-.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:38px}
-.st{opacity:0;transform:translateY(20px);animation:rise var(--enter) var(--ease) forwards}
-.st1{animation-delay:.25s}.st2{animation-delay:.4s}.st3{animation-delay:.55s}.st4{animation-delay:.7s}
-@keyframes rise{to{opacity:1;transform:none}}
-.scroll-cue{position:absolute;left:50%;bottom:28px;width:1px;height:46px;background:linear-gradient(var(--cyan),transparent);transform:translateX(-50%);opacity:.6;animation:cue 2.8s var(--ease) infinite}
-@keyframes cue{0%{transform:translateX(-50%) scaleY(0);transform-origin:top}50%{transform:translateX(-50%) scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:translateX(-50%) scaleY(0);transform-origin:bottom}}
-@media(max-width:600px){.g1,.g2{width:90vw;height:90vw}.beams .run.c,.beams .run.d{display:none}}
+.edge{position:absolute;border-radius:50%;filter:blur(60px)}
+.e1{width:62vw;height:62vw;max-width:880px;max-height:880px;left:-34vw;top:-30vw;background:radial-gradient(circle,rgba(0,217,255,.30),rgba(0,217,255,.06) 45%,transparent 68%)}
+.e2{width:52vw;height:52vw;max-width:760px;max-height:760px;right:-30vw;bottom:-30vw;background:radial-gradient(circle,rgba(102,229,255,.24),rgba(0,217,255,.05) 45%,transparent 68%)}
+.lines{position:absolute;inset:0;width:100%;height:100%}
+.lines .f{stroke:rgba(102,229,255,.09);stroke-width:1;vector-effect:non-scaling-stroke}
+.lines .sig{stroke:url(#sigGrad);stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;opacity:.55;animation:draw 1.9s var(--ease) .25s forwards}
+.lines .sig.r{animation-delay:.75s;opacity:.4}
+.lines .run{stroke:#E9FCFF;stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:.07 1;stroke-dashoffset:.07;opacity:0;filter:drop-shadow(0 0 6px #00D9FF);animation:run 1.9s var(--ease) .25s forwards}
+.lines .run.r{animation-delay:.75s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes run{0%{opacity:0;stroke-dashoffset:.07}10%{opacity:1}85%{opacity:1}100%{opacity:0;stroke-dashoffset:-1}}
+.lines.m{display:none}
+.vign{position:absolute;inset:0;background:radial-gradient(ellipse 58% 52% at 50% 50%,#000 30%,transparent 100%)}
+.hero-c{position:relative;text-align:center;max-width:960px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid var(--line2);border-radius:999px;font-size:var(--t-xs);color:var(--mute);background:rgba(5,10,15,.7)}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.hero h1{font-size:var(--t-2xl);letter-spacing:-.045em;line-height:1.02;margin:26px auto 24px;max-width:18ch}
+.hero .lead{margin:0 auto;text-align:center;max-width:640px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.stack{margin-top:34px;font-size:var(--t-xs);color:var(--dim)}
+.stack b{color:var(--mute);font-weight:500}
+@media(max-width:760px){
+  .hero{padding:116px 0 84px;min-height:auto}
+  .e1{width:120vw;height:120vw;left:-70vw;top:-60vw}
+  .e2{width:110vw;height:110vw;right:-70vw;bottom:-55vw}
+  .lines.d{display:none}.lines.m{display:block}
+  .e1{background:radial-gradient(circle,rgba(0,217,255,.42),rgba(0,217,255,.08) 45%,transparent 68%)}
+  .e2{background:radial-gradient(circle,rgba(102,229,255,.34),rgba(0,217,255,.07) 45%,transparent 68%)}
+  .vign{background:radial-gradient(ellipse 80% 42% at 50% 46%,rgba(0,0,0,.85) 30%,transparent 100%)}
+  .hero h1{max-width:none;font-size:clamp(36px,10.4vw,44px)}
+  .ctas .btn{width:100%;max-width:340px}
+}
 </style>
 <section class="hero" id="top">
   <div class="bg" aria-hidden="true">
-    <div data-par=".12" style="position:absolute;inset:0"><div class="glow g1"></div></div>
-    <div data-par="-.1" style="position:absolute;inset:0"><div class="glow g2"></div></div>
-    <div class="glow g3"></div>
-    <div class="grid"></div>
-    <svg class="beams" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" data-par=".06">
-      <defs><linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#00D9FF" stop-opacity="0"/><stop offset=".6" stop-color="#66E5FF"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+    <div class="edge e1"></div>
+    <div class="edge e2"></div>
+    <svg class="lines d" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sigGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00D9FF" stop-opacity="0"/><stop offset=".45" stop-color="#00D9FF"/><stop offset="1" stop-color="#66E5FF" stop-opacity=".2"/></linearGradient>
+      </defs>
       <g fill="none">
-        <path class="base" d="M-80 640 L520 -40"/><path class="run" d="M-80 640 L520 -40"/>
-        <path class="base" d="M-120 900 L380 330"/><path class="run b" d="M-120 900 L380 330"/>
-        <path class="base" d="M960 960 L1520 320"/><path class="run c" d="M960 960 L1520 320"/>
-        <path class="base" d="M1120 940 L1520 480"/><path class="run d" d="M1120 940 L1520 480"/>
-        <path class="base" d="M1080 -40 L1500 180"/><path class="run b" d="M1080 -40 L1500 180"/>
+        <path class="f" d="M-60 760 L560 -40"/>
+        <path class="f" d="M-60 860 L380 300"/>
+        <path class="f" d="M100 960 L800 -40" opacity=".5"/>
+        <path class="f" d="M1500 140 L900 960"/>
+        <path class="f" d="M1500 360 L1080 960"/>
+        <path class="f" d="M1500 -40 L1220 340" opacity=".6"/>
+        <path class="sig" pathLength="1" d="M-60 800 L600 -40"/>
+        <path class="run" pathLength="1" d="M-60 800 L600 -40"/>
+        <path class="sig r" pathLength="1" d="M1500 220 L940 960"/>
+        <path class="run r" pathLength="1" d="M1500 220 L940 960"/>
       </g>
     </svg>
-    <div class="sweep"></div>
+    <svg class="lines m" viewBox="0 0 390 860" preserveAspectRatio="xMidYMid slice">
+      <g fill="none">
+        <path class="f" d="M-20 400 L200 -20"/>
+        <path class="f" d="M-20 520 L120 280" opacity=".7"/>
+        <path class="f" d="M410 480 L190 900"/>
+        <path class="f" d="M410 600 L300 820" opacity=".7"/>
+        <path class="sig" pathLength="1" d="M-20 460 L230 -20"/>
+        <path class="run" pathLength="1" d="M-20 460 L230 -20"/>
+        <path class="sig r" pathLength="1" d="M410 400 L160 900"/>
+        <path class="run r" pathLength="1" d="M410 400 L160 900"/>
+      </g>
+    </svg>
+    <div class="vign"></div>
   </div>
   <div class="hero-c">
-    <span class="tag st st1"><i></i>n8n automation for UK service businesses</span>
-    <h1 class="st st2">Reply to every enquiry in <span class="accent">minutes</span>.</h1>
-    <p class="lede st st3">Instant replies, owner alerts and polite follow-ups, running quietly in the background so no enquiry goes cold while you're busy doing the job.</p>
-    <div class="ctas st st4">
-      <a class="btn btn-p" href="#try">Send a test enquiry <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="btn btn-g" href="#demo">Watch the 2-minute demo</a>
+    <span class="eyebrow"><i></i>Enquiry automation for UK service businesses</span>
+    <h1>Every enquiry answered in minutes, even when you're on a job.</h1>
+    <p class="lead">KhetiaTech builds systems that reply to new customers instantly, alert the right person on their phone, and send polite follow-ups until the customer books.</p>
+    <div class="ctas">
+      <a class="btn btn-p" href="#contact">Send a test enquiry <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn-g" href="#how">See how an enquiry moves</a>
     </div>
+    <p class="stack">Built in <b>n8n</b> around the tools you already use: your <b>website form</b>, <b>email</b>, <b>Telegram</b> and <b>Google Calendar</b>.</p>
   </div>
-  <span class="scroll-cue" aria-hidden="true"></span>
 </section>
 
-<div class="rule"></div>
-
-<!-- PROBLEM -->
+<!-- SERVICES -->
 <style>
-.prob{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,90px);align-items:end}
-.prob h2 .accent{display:block}
-.prob p{font-size:18px;color:var(--mute);max-width:520px}
-.prob p+p{margin-top:18px}
-.prob strong{color:var(--ink);font-weight:500}
-@media(max-width:820px){.prob{grid-template-columns:1fr}}
+.svc-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:end;margin-bottom:clamp(48px,6vw,72px)}
+.svc-head .lead{font-size:var(--t-md)}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.svc article{position:relative;padding:36px 40px 40px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:20px;align-items:start}
+.svc article:nth-child(2n){padding:36px 0 40px 40px;border-left:1px solid var(--line)}
+.ico{width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);display:grid;place-items:center;background:rgba(0,217,255,.04);transition:border-color var(--mid),transform var(--mid) var(--ease)}
+.ico svg{width:21px;height:21px;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc article:last-child:nth-child(odd){grid-column:1/-1;padding-right:0}
+.svc article:hover .ico{border-color:rgba(0,217,255,.7);transform:translateY(-2px)}
+.svc h3{margin:9px 0 10px}
+.svc p{color:var(--mute);font-size:var(--t-sm);line-height:1.65}
+.fit{margin-top:36px;color:var(--mute);font-size:var(--t-sm)}
+.fit b{color:var(--ink);font-weight:500}
+@media(max-width:860px){.svc-head{grid-template-columns:1fr}.svc{grid-template-columns:1fr}.svc article,.svc article:nth-child(2n){padding:30px 0;border-left:0}}
 </style>
-<section class="sec">
-  <div class="wrap prob">
-    <h2 class="reveal">Every missed enquiry <span class="accent">is a lost job.</span></h2>
-    <div class="reveal">
-      <p>Most service businesses don't lose customers on price. They lose them because an enquiry sat unanswered while the owner was busy doing the job.</p>
-      <p><strong>KhetiaTech builds a speed-to-lead and booking system that fixes that</strong>, so the first business to reply is yours.</p>
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div class="rv"><span class="kicker">What we build</span><h2>One system that handles enquiries from first message to booking.</h2></div>
+      <p class="lead rv">We set it up around how your business already works, test it with you, and keep it running quietly in the background.</p>
     </div>
+    <div class="svc" id="svc"></div>
+    <p class="fit rv">Designed for owner-managed UK businesses handling roughly <b>10 to 100 enquiries a month</b>, such as clinics and local service firms.</p>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
 <style>
-.how{background:var(--bg2);overflow:hidden}
-.how::before{content:"";position:absolute;right:-10%;top:10%;width:50%;height:80%;background:radial-gradient(circle,rgba(0,217,255,.07),transparent 65%);pointer-events:none}
-.how-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(44px,6vw,72px)}
-.how-head p{max-width:420px;color:var(--mute)}
-.flow{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
-.card{position:relative;padding:28px 26px 30px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);overflow:hidden;transition:border-color var(--fast) var(--ease),transform var(--fast) var(--ease),box-shadow var(--fast) var(--ease)}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,-40%),rgba(0,217,255,.10),transparent 60%);opacity:0;transition:opacity var(--fast)}
-.card:hover{border-color:rgba(0,217,255,.45);transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(0,217,255,.45)}
-.card:hover::before{opacity:1}
-.ico{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line2);background:rgba(0,217,255,.05);margin-bottom:22px;transition:transform var(--fast) var(--ease),border-color var(--fast)}
-.ico svg{width:22px;height:22px;stroke:var(--cyan);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.card:hover .ico{transform:translateY(-2px) rotate(-4deg);border-color:var(--cyan)}
-.card h3{font-size:19px;letter-spacing:-.02em;margin-bottom:8px;line-height:1.25}
-.card p{color:var(--mute);font-size:15.5px}
-.track{position:absolute;left:0;right:0;top:-34px;height:1px;background:var(--line)}
-.track span{position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--cyan),var(--ice));transform:scaleX(var(--p,0));transform-origin:left;box-shadow:0 0 12px var(--cyan)}
-.fit{margin-top:clamp(44px,6vw,64px);padding-top:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mute)}
-.fit b{color:var(--ink);font-weight:500}
-@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.flow{grid-template-columns:1fr}}
+.how{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.how-head{max-width:720px;margin-bottom:clamp(48px,6vw,72px)}
+.how-head .lead{margin-top:18px;font-size:var(--t-md)}
+.tag{display:inline-block;font-size:var(--t-xs);color:var(--ice);border:1px solid var(--line2);border-radius:999px;padding:4px 11px;margin-bottom:18px}
+.flowbox{position:relative}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.flowbox::before{content:"";position:absolute;left:0;right:0;top:15px;height:1px;background:var(--line)}
+.flowbox .beam{position:absolute;left:0;right:0;top:15px;height:1px;background:linear-gradient(90deg,var(--cyan),var(--ice));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease);box-shadow:0 0 10px rgba(0,217,255,.7)}
+.flowbox.in .beam{transform:scaleX(1)}
+.flow li{position:relative;padding-top:46px}
+.flow .dot{position:absolute;top:8px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg2);border:1px solid var(--line2);transition:border-color 400ms,background-color 400ms,box-shadow 400ms}
+.flowbox.in .dot{border-color:var(--cyan);background:#00222b;box-shadow:0 0 0 4px rgba(0,217,255,.08)}
+.flow li:nth-child(2) .dot{transition-delay:.25s}.flow li:nth-child(3) .dot{transition-delay:.5s}.flow li:nth-child(4) .dot{transition-delay:.75s}.flow li:nth-child(5) .dot{transition-delay:1s}.flow li:nth-child(6) .dot{transition-delay:1.25s}
+.when{font-size:var(--t-xs);color:var(--ice);font-variant-numeric:tabular-nums;white-space:nowrap}
+.flow h3{font-size:var(--t-md);margin:8px 0 8px;line-height:1.3}
+.flow p{font-size:var(--t-sm);color:var(--mute);line-height:1.6}
+.note{margin-top:44px;font-size:var(--t-xs);color:var(--dim)}
+@media(max-width:1000px){
+  .flow{grid-template-columns:1fr;gap:0;padding-left:34px}
+  .flowbox::before,.flowbox .beam{left:7px;right:auto;top:8px;bottom:40px;width:1px;height:auto}
+  .flowbox .beam{transform:scaleY(0);transform-origin:top;background:linear-gradient(var(--cyan),var(--ice))}
+  .flowbox.in .beam{transform:scaleY(1)}
+  .flow li{padding:0 0 32px}
+  .flow .dot{left:-34px;top:2px}
+}
 </style>
 <section class="sec how" id="how">
   <div class="wrap">
-    <div class="how-head">
-      <h2 class="reveal">How it works</h2>
-      <p class="reveal">Six small automations that work together from the moment someone fills in your form until they book.</p>
+    <div class="how-head rv">
+      <span class="tag">Example workflow</span>
+      <h2>How an enquiry moves through the system.</h2>
+      <p class="lead">Here's a typical enquiry for a clinic, from the moment it's sent to the moment it's booked.</p>
     </div>
-    <div class="flow" id="flow" role="list">
-      <div class="track" aria-hidden="true"><span id="trackFill"></span></div>
-    </div>
-    <div class="fit reveal">
-      <span>Built in <b>n8n</b> for owner-managed UK businesses that handle roughly <b>10 to 100 enquiries a month</b>.</span>
-      <a class="accent" href="#try" style="text-decoration:none;font-weight:500">See it for yourself →</a>
-    </div>
+    <div class="flowbox" id="flowbox"><span class="beam" aria-hidden="true"></span><ol class="flow" id="flow"></ol></div>
+    <p class="note">Illustrative example. Names, timings, channels and wording are set up for each business.</p>
   </div>
 </section>
 
 <!-- DEMO -->
 <style>
-.demo-head{text-align:center;max-width:680px;margin:0 auto clamp(40px,5vw,60px)}
-.demo-head p{color:var(--mute);margin-top:16px;font-size:17.5px}
-.frame{position:relative;max-width:980px;margin:0 auto;border-radius:18px;padding:1px;background:linear-gradient(140deg,rgba(0,217,255,.55),rgba(102,229,255,.08) 35%,rgba(102,229,255,.08) 65%,rgba(0,240,255,.45))}
-.frame::after{content:"";position:absolute;inset:8% 6% -6%;z-index:-1;background:radial-gradient(ellipse,rgba(0,217,255,.22),transparent 70%);filter:blur(40px);animation:breathe 18s ease-in-out infinite}
-.player{position:relative;aspect-ratio:16/9;border-radius:17px;overflow:hidden;background:#05080b}
+.demo-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,56px)}
+.frame{position:relative;border-radius:18px;padding:1px;background:linear-gradient(145deg,rgba(0,217,255,.5),rgba(102,229,255,.08) 30%,rgba(102,229,255,.06) 70%,rgba(102,229,255,.35))}
+.player{position:relative;aspect-ratio:16/9;border-radius:17px;overflow:hidden;background:#04080b}
 .player button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center}
-.player img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity var(--fast),transform 600ms var(--ease)}
-.player button:hover img{opacity:1;transform:scale(1.015)}
-.play{position:relative;width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);border:1px solid rgba(102,229,255,.6);box-shadow:0 0 30px -4px rgba(0,217,255,.6);transition:transform var(--fast) var(--ease)}
-.player button:hover .play{transform:scale(1.06)}
-.player button:focus-visible{outline:2px solid var(--ice);outline-offset:-4px}
-.play svg{width:26px;height:26px;margin-left:4px}
+.player img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity var(--mid),transform 700ms var(--ease)}
+.player button:hover img{opacity:1;transform:scale(1.012)}
+.player button:focus-visible{outline:2px solid var(--ice);outline-offset:-6px;border-radius:17px}
+.play{position:relative;display:inline-flex;align-items:center;gap:12px;padding:14px 22px 14px 16px;border-radius:999px;background:rgba(0,0,0,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(102,229,255,.5);font-size:var(--t-sm);font-weight:500;transition:transform var(--fast) var(--ease),border-color var(--fast)}
+.play i{width:34px;height:34px;border-radius:50%;background:var(--cyan);display:grid;place-items:center}
+.play svg{width:14px;height:14px;margin-left:2px}
+.player button:hover .play{transform:translateY(-1px);border-color:var(--ice)}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:860px){.demo-head{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="demo">
   <div class="wrap">
     <div class="demo-head">
-      <h2 class="reveal">See it working in <span class="accent">2 minutes</span></h2>
-      <p class="reveal">A real enquiry comes in, the customer gets a reply straight away, and the owner gets a one-tap alert.</p>
+      <div class="rv"><span class="kicker">Demo</span><h2>Watch the real system handle an enquiry.</h2></div>
+      <p class="lead rv" style="font-size:var(--t-md)">A two-minute walkthrough: the form is submitted, the customer gets a reply straight away, and the owner gets an alert they can act on in one tap.</p>
     </div>
-    <div class="frame reveal">
+    <div class="frame rv">
       <div class="player" id="player">
-        <button type="button" id="playBtn" aria-label="Play the KhetiaTech speed-to-lead demo video">
-          <img src="https://i.ytimg.com/vi/s70BAgpoK-U/maxresdefault.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/s70BAgpoK-U/hqdefault.jpg'">
-          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="#00D9FF"/></svg></span>
+        <button type="button" id="playBtn" aria-label="Play the two-minute KhetiaTech demo video">
+          <img src="https://i.ytimg.com/vi/s70BAgpoK-U/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/s70BAgpoK-U/hqdefault.jpg'">
+          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="#00141b"/></svg></i>Play demo · 2 min</span>
         </button>
       </div>
     </div>
   </div>
 </section>
 
-<div class="rule"></div>
-
-<!-- TRY IT -->
+<!-- PROCESS -->
 <style>
-.try{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,80px);align-items:start}
-.try .intro{position:sticky;top:110px}
-.try .intro>p{color:var(--mute);margin-top:18px;font-size:17.5px}
-.steps{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:18px}
-.steps li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;color:var(--mute)}
-.steps b{display:block;color:var(--ink);font-weight:500}
-.dot{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:var(--cyan);font-size:14px;font-weight:600;background:var(--card)}
-.formcard{position:relative;border-radius:18px;background:var(--card);border:1px solid var(--line);padding:10px;overflow:hidden;transition:border-color var(--fast)}
-.formcard:hover{border-color:rgba(0,217,255,.35)}
-.formcard::before{content:"";position:absolute;inset:-1px;border-radius:18px;background:linear-gradient(180deg,rgba(0,217,255,.35),transparent 30%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:1px;pointer-events:none}
-.formcard iframe{display:block;width:100%;height:760px;border:0;border-radius:12px;background:var(--card)}
-.formnote{font-size:13.5px;color:var(--mute);margin-top:14px;text-align:center}
-.formnote a{color:var(--ice)}
-@media(max-width:860px){.try{grid-template-columns:1fr}.try .intro{position:static}}
+.proc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px 72px;align-items:start}
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
+.steps .n{font-size:var(--t-sm);color:var(--ice);font-variant-numeric:tabular-nums;padding-top:3px}
+.steps h3{font-size:var(--t-lg);margin-bottom:8px}
+.steps p{color:var(--mute);font-size:var(--t-sm);line-height:1.65}
+@media(max-width:860px){.proc{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="try">
-  <div class="wrap try">
-    <div class="intro reveal">
-      <h2>Try it now: <span class="accent">send a test enquiry.</span></h2>
-      <p>Fill in the form and watch the reply land in your inbox. It's the same system we'd build for your business.</p>
-      <ol class="steps">
-        <li><span class="dot">1</span><span><b>You send an enquiry</b>Use any email address you can check.</span></li>
-        <li><span class="dot">2</span><span><b>You get an instant reply</b>Automatically, by email, within minutes.</span></li>
-        <li><span class="dot">3</span><span><b>We get a one-tap alert</b>So a real person follows up properly.</span></li>
-      </ol>
-    </div>
-    <div class="reveal">
-      <div class="formcard">
-        <iframe src="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" title="KhetiaTech enquiry form" loading="lazy"></iframe>
-      </div>
-      <p class="formnote">Form not loading? <a href="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0">Open it in a new page</a> or email <a href="mailto:jay@khetiatech.com">jay@khetiatech.com</a>.</p>
-    </div>
+<section class="sec" id="process" style="padding-top:0">
+  <div class="wrap proc">
+    <div class="rv"><span class="kicker">Process</span><h2>From first call to live system.</h2><p class="lead" style="margin-top:18px;font-size:var(--t-md)">You stay in control at every step. Nothing goes live until you've seen it work with your own test enquiries.</p></div>
+    <ol class="steps rv">
+      <li><span class="n">Step 1</span><div><h3>Map how enquiries reach you</h3><p>A short call to see your form, inbox and calendar, who should be alerted, and how you like to reply.</p></div></li>
+      <li><span class="n">Step 2</span><div><h3>Build and test together</h3><p>We build the workflow in n8n around your tools and run test enquiries with you until every message reads right.</p></div></li>
+      <li><span class="n">Step 3</span><div><h3>Go live</h3><p>New enquiries get an instant reply, you get the alerts and the daily summary, and we're a message away for changes.</p></div></li>
+    </ol>
   </div>
 </section>
 
+<!-- CONTACT -->
+<style>
+.contact{background:var(--bg2);border-top:1px solid var(--line);overflow:hidden}
+.contact::before{content:"";position:absolute;left:-12%;top:-30%;width:52%;height:90%;background:radial-gradient(circle,rgba(0,217,255,.10),transparent 62%);pointer-events:none}
+.contact::after{content:"";position:absolute;left:50%;top:-1px;width:min(520px,60%);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
+.ct{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px 72px;align-items:start}
+.ct .intro{position:sticky;top:104px}
+.ct .lead{margin-top:18px;font-size:var(--t-md)}
+.what{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:16px}
+.what li{display:grid;grid-template-columns:28px 1fr;gap:12px;color:var(--mute);font-size:var(--t-sm);line-height:1.55}
+.what b{display:block;color:var(--ink);font-weight:500;font-size:var(--t-md);margin-bottom:2px}
+.what svg{width:20px;height:20px;margin-top:3px;fill:none;stroke:var(--cyan);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.alt{margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:var(--t-sm);color:var(--mute)}
+.alt a{color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(102,229,255,.35);transition:border-color var(--fast)}
+.alt a:hover{border-color:var(--ice)}
+.formcard{border-radius:18px;border:1px solid var(--line2);background:var(--card);padding:8px;box-shadow:0 30px 80px -50px rgba(0,217,255,.45)}
+.formcard iframe{display:block;width:100%;height:740px;border:0;border-radius:12px;background:var(--card)}
+.formnote{margin-top:14px;font-size:var(--t-xs);color:var(--dim);text-align:center}
+.formnote a{color:var(--mute)}
+@media(max-width:900px){.ct{grid-template-columns:1fr}.ct .intro{position:static}}
+</style>
+<section class="sec contact" id="contact">
+  <div class="wrap ct">
+    <div class="intro rv">
+      <span class="kicker">Enquire</span>
+      <h2>Send a test enquiry and see it work.</h2>
+      <p class="lead">This form runs on the same kind of system we build for clients. Use a real email address you can check.</p>
+      <ul class="what">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span><b>You get an automatic reply</b>Sent to your inbox within minutes of submitting.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><span><b>Jay gets an alert</b>And replies personally about your business.</span></li>
+      </ul>
+      <p class="alt">Prefer email? Write to <a href="mailto:jay@khetiatech.com">jay@khetiatech.com</a></p>
+    </div>
+    <div class="rv">
+      <div class="formcard">
+        <iframe src="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" title="KhetiaTech enquiry form" loading="lazy"></iframe>
+      </div>
+      <p class="formnote">Form not showing? <a href="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
 <!-- FOOTER -->
 <style>
-footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 40px;position:relative;overflow:hidden}
-footer::before{content:"";position:absolute;left:50%;top:-1px;width:min(560px,70%);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--cyan),transparent);box-shadow:0 0 18px var(--cyan)}
-.foot{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
-.foot .logo{margin-bottom:14px}
-.foot p{color:var(--mute);font-size:14.5px;max-width:460px}
-.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;justify-items:end}
-.foot ul a{color:var(--mute);text-decoration:none;font-size:14.5px;transition:color var(--fast)}
-.foot ul a:hover{color:var(--ice)}
-.legal{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){.foot{grid-template-columns:1fr}.foot ul{justify-items:start}}
+footer{border-top:1px solid var(--line);padding:56px 0 36px;font-size:var(--t-sm)}
+.foot{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,.6fr));gap:32px}
+.foot p{color:var(--mute);max-width:380px;margin-top:14px}
+.foot h4{margin:0 0 14px;font-size:var(--t-xs);font-weight:500;color:var(--dim)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.foot ul a{color:var(--mute);text-decoration:none;transition:color var(--fast)}
+.foot ul a:hover{color:var(--ink)}
+.legal{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:var(--t-xs);color:var(--dim)}
+@media(max-width:700px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
 </style>
-<footer id="contact">
+<footer>
   <div class="wrap">
     <div class="foot">
       <div>
         <a class="logo" href="#top"><svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x=".5" y=".5" width="25" height="25" rx="7" stroke="rgba(102,229,255,.45)"/><path d="M8 6.5v13M8 13l8-6.5M10.5 11l6 8.5" stroke="#00D9FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>KhetiaTech</a>
-        <p>Speed-to-lead and booking automation for UK service businesses. Email <a class="accent" href="mailto:jay@khetiatech.com" style="text-decoration:none">jay@khetiatech.com</a></p>
+        <p>Enquiry automation for UK service businesses: instant replies, owner alerts and follow-ups that stop when the customer books.</p>
       </div>
-      <ul>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#demo">Demo</a></li>
-        <li><a href="#try">Send a test enquiry</a></li>
-        <li><a href="https://sites.google.com/khetiatech.com/khetiatech/privacy">Privacy notice</a></li>
-      </ul>
+      <div>
+        <h4>Site</h4>
+        <ul><li><a href="#services">What we build</a></li><li><a href="#how">How it works</a></li><li><a href="#demo">Demo</a></li><li><a href="#process">Process</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="#contact">Send a test enquiry</a></li><li><a href="mailto:jay@khetiatech.com">jay@khetiatech.com</a></li><li><a href="https://sites.google.com/khetiatech.com/khetiatech/privacy">Privacy notice</a></li></ul>
+      </div>
     </div>
     <div class="legal">
-      <span>KhetiaTech Ltd is a company registered in England and Wales. Company number: 17465781. Registered office: 20 Wenlock Road, London, England, N1 7GU.</span>
+      <span>KhetiaTech Ltd is a company registered in England and Wales. Company number 17465781. Registered office: 20 Wenlock Road, London, England, N1 7GU.</span>
       <span>© <span id="yr">2026</span> KhetiaTech Ltd</span>
     </div>
   </div>
@@ -313,41 +386,51 @@ footer::before{content:"";position:absolute;left:50%;top:-1px;width:min(560px,70
 
 <script>
 {
-  const steps=[
-    ['Captured in one place','Every enquiry from your website form lands in a single list, so nothing gets lost in inboxes.','<path d="M4 7h16M4 12h16M4 17h10"/>'],
-    ['Instant, friendly reply','The customer gets a personal-sounding email reply straight away, even when you are on a job.','<path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>'],
-    ['One-tap owner alert','You get an alert on your phone with the details, so you can call back in one tap.','<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>'],
-    ['Polite follow-ups','Up to two gentle follow-ups run automatically, with STOP handling built in.','<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>'],
-    ['Stops when they book','The moment the customer books, every follow-up stops. No awkward chasers.','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="m9 15 2 2 4-4"/>'],
-    ['Daily catch-up list','A short daily list shows anything still unanswered, so you always know where you stand.','<path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/>']
+  document.body.classList.remove('no-js');
+  var I={
+    form:'<path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/>',
+    reply:'<path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>',
+    alert:'<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/><path d="M10 8h4"/>',
+    follow:'<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>',
+    cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="m9 15 2 2 4-4"/>',
+    list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/>'
+  };
+  var svc=[
+    ['form','Capture and tidy every enquiry','Website enquiries land in one place. UK phone numbers are checked and duplicates are merged, so you see one clean record per person.'],
+    ['reply','Instant reply to the customer','A friendly email or text goes out straight away with your booking link, so they hear from you before they try someone else.'],
+    ['alert','A phone alert to the right person','The details arrive on your phone through Telegram, with one-tap buttons to mark the enquiry as called or booked.'],
+    ['follow','Follow-ups that stop at the right time','If there is no booking, up to two polite follow-ups go out. They stop when a booking appears in Google Calendar or the customer replies STOP.'],
+    ['list','A daily list of anything unanswered','One short summary each day shows which enquiries still need a reply, so nothing slips through.']
   ];
-  const flow=document.getElementById('flow');
-  flow.insertAdjacentHTML('beforeend',steps.map(([t,d,i])=>'<div class="card reveal" role="listitem"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+i+'</svg></div><h3>'+t+'</h3><p>'+d+'</p></div>').join(''));
-
+  document.getElementById('svc').innerHTML=svc.map(function(s){return '<article class="rv"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+I[s[0]]+'</svg></span><div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div></article>'}).join('');
+  var flow=[
+    ['09:14','Enquiry sent','Sarah asks your clinic about a physio appointment through the website form.'],
+    ['09:14','Instant reply','She gets a friendly email straight away with your booking link.'],
+    ['09:14','Owner alerted','You get a Telegram alert with her name, number and message, plus Called and Booked buttons.'],
+    ['Next day','Follow-up 1','No booking yet, so a short, polite reminder goes out automatically.'],
+    ['Day 3','Booked','Sarah books through the link. Every remaining follow-up stops on its own.'],
+    ['18:00 daily','Daily summary','Anything still unanswered is listed for you, so nothing is missed.']
+  ];
+  var fl=document.getElementById('flow'),fb=document.getElementById('flowbox');
+  fl.insertAdjacentHTML('beforeend',flow.map(function(f){return '<li><span class="dot" aria-hidden="true"></span><span class="when">'+f[0]+'</span><h3>'+f[1]+'</h3><p>'+f[2]+'</p></li>'}).join(''));
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.flow')?(i%3)*90:0)+'ms';io.observe(el)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fb.classList.add('in');fo.disconnect()}})},{threshold:.3});
+  fo.observe(fb);
 
-  const cards=document.querySelectorAll('.card');
-  cards.forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+  var nav=document.getElementById('nav'),btn=document.getElementById('menuBtn'),links=document.getElementById('links');
+  function setMenu(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.setAttribute('aria-label',open?'Close menu':'Open menu')}
+  btn.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+  links.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);btn.focus()}});
+  var ticking=false;
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){nav.classList.toggle('scrolled',scrollY>16);ticking=false})}},{passive:true});
+  nav.classList.toggle('scrolled',scrollY>16);
 
-  const nav=document.getElementById('nav'),fill=document.getElementById('trackFill'),par=[...document.querySelectorAll('[data-par]')];
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let ticking=false;
-  const onScroll=()=>{
-    const y=scrollY,vh=innerHeight;
-    nav.classList.toggle('scrolled',y>24);
-    const r=flow.getBoundingClientRect();
-    fill.style.setProperty('--p',Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.3))).toFixed(3));
-    if(!reduce&&innerWidth>700)par.forEach(el=>{const k=parseFloat(el.dataset.par);const b=el.getBoundingClientRect();el.style.transform='translate3d(0,'+((b.top+b.height/2-vh/2)*k).toFixed(1)+'px,0)'});
-    ticking=false;
-  };
-  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-  addEventListener('resize',onScroll);onScroll();
-
-  document.getElementById('playBtn').addEventListener('click',()=>{
-    document.getElementById('player').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/s70BAgpoK-U?autoplay=1&rel=0&modestbranding=1" title="KhetiaTech speed-to-lead demo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  document.getElementById('playBtn').addEventListener('click',function(){
+    document.getElementById('player').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/s70BAgpoK-U?autoplay=1&rel=0&modestbranding=1" title="KhetiaTech two-minute demo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
   });
 }
 </script>
