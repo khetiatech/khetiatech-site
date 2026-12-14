@@ -7,10 +7,12 @@
 <meta name="description" content="KhetiaTech Ltd customer privacy notice: what personal information we collect, why, how long we keep it, who we share it with and how to complain.">
 <link rel="canonical" href="https://www.khetiatech.com/privacy.html">
 <meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--bg:#000;--bg2:#050A0F;--card:#0A1016;--line:rgba(102,229,255,.11);--line2:rgba(102,229,255,.24);--cyan:#00D9FF;--ice:#66E5FF;--hi:#00F0FF;--ink:#fff;--mute:#A1AAB5;--dim:#6B7682;--ease:cubic-bezier(.22,.61,.36,1);--pad:clamp(20px,5vw,48px);color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:88px}
@@ -34,6 +36,9 @@ a:hover{border-color:var(--ice)}
 .kicker{font-size:15px;color:var(--ice);font-weight:500;display:block;margin-bottom:16px}
 h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.04em;font-weight:600;max-width:20ch;text-wrap:balance}
 .intro{color:var(--mute);font-size:20px;max-width:640px;margin:20px 0 0}
+.upd{margin:12px 0 0;color:var(--dim);font-size:14px}
+.linkbtn{padding:0;border:0;border-bottom:1px solid rgba(102,229,255,.35);background:none;color:var(--ice);font:inherit;cursor:pointer}
+.linkbtn:hover{border-color:var(--ice)}
 .layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:64px;padding-top:56px;padding-bottom:96px}
 .toc{position:sticky;top:100px;align-self:start;font-size:14px}
 .toc p{margin:0 0 12px;color:var(--dim);font-size:13px}
@@ -76,6 +81,7 @@ footer a{color:var(--mute);border:0}
     <span class="kicker">Privacy notice</span>
     <h1>KhetiaTech Ltd customer privacy notice</h1>
     <p class="intro">This privacy notice tells you what to expect us to do with your personal information.</p>
+    <p class="upd">Last updated: December 2026</p>
   </div>
 </div>
 
@@ -85,6 +91,7 @@ footer a{color:var(--mute);border:0}
   <ol>
     <li><a href="#contact-details">Contact details</a></li>
     <li><a href="#what-we-collect">What information we collect, use, and why</a></li>
+    <li><a href="#website">Our website</a></li>
     <li><a href="#lawful-bases">Lawful bases and data protection rights</a></li>
     <li><a href="#sources">Where we get personal information from</a></li>
     <li><a href="#retention">How long we keep information</a></li>
@@ -140,6 +147,23 @@ footer a{color:var(--mute);border:0}
     <li>Financial transaction information</li>
     <li>Correspondence</li>
   </ul>
+</section>
+
+<section id="website">
+  <h2>Our website</h2>
+  <p>This section explains what happens when you visit www.khetiatech.com.</p>
+  <h3>Hosting</h3>
+  <p>Our website is hosted by GitHub Pages (GitHub, Inc.). When you visit, GitHub logs your IP address for security purposes, under GitHub’s own privacy statement.</p>
+  <h3>Fonts and images</h3>
+  <p>Our fonts and images are served from our own website, so loading a page doesn’t send your details to a font or image service.</p>
+  <h3>The demo video</h3>
+  <p>The demo video is hosted on YouTube. Nothing loads from YouTube until you press play. When you do, the video plays in YouTube’s privacy-enhanced mode, and YouTube (Google) receives information such as your IP address and may store or read information on your device. Google’s privacy policy applies to this.</p>
+  <h3>The test enquiry form</h3>
+  <p>The enquiry form runs on our own automation system (n8n), hosted by Hostinger. When you send it, we save your enquiry in a Google Sheet, send you an automatic email reply through Google Workspace, and send an alert with your name, contact details and message to Jay’s Telegram account so he can reply personally. We keep enquiries for the period shown under “Enquiries that do not become clients” in <a href="#retention">How long we keep information</a>.</p>
+  <h3>Booking a call</h3>
+  <p>If you book a call, the booking page is provided by Google Calendar, part of Google Workspace, which receives the details you enter.</p>
+  <h3>Cookies</h3>
+  <p>We don’t set cookies on this website.</p>
 </section>
 
 <section id="lawful-bases">
@@ -223,11 +247,16 @@ footer a{color:var(--mute);border:0}
 <section id="sharing">
   <h2>Who we share information with</h2>
   <h3>Data processors</h3>
-  <div class="card"><p><strong>Google Workspace (Google LLC / relevant Google contracting entity)</strong></p><p>This data processor does the following activities for us: Provides business email, cloud storage, document and spreadsheet services used by KhetiaTech Ltd, including Gmail, Google Drive and Google Sheets. Personal information may be stored, transmitted or processed through these services when we manage enquiries, prospects, client contacts, correspondence and business records.</p></div>
+  <div class="card"><p><strong>Google Workspace (Google LLC / relevant Google contracting entity)</strong></p><p>This data processor does the following activities for us: Provides business email, calendar, cloud storage, document and spreadsheet services used by KhetiaTech Ltd, including Gmail, Google Calendar (including our booking page), Google Drive and Google Sheets. Personal information may be stored, transmitted or processed through these services when we manage enquiries, prospects, client contacts, correspondence and business records.</p></div>
   <div class="card"><p><strong>Hostinger</strong></p><p>This data processor does the following activities for us: Provides VPS and hosting infrastructure used by KhetiaTech Ltd, including infrastructure on which our self-hosted n8n automation environment operates. Personal information may be stored or processed on this infrastructure when workflows handle business, prospect or client information.</p></div>
   <div class="card"><p><strong>OpenAI</strong></p><p>This data processor does the following activities for us: Provides artificial intelligence services used within certain KhetiaTech Ltd workflows to analyse, extract, classify or transform information. Where personal information is submitted through OpenAI's business or API services, OpenAI may process that information on KhetiaTech Ltd's behalf in order to provide those services.</p></div>
   <h3>Others we share personal information with</h3>
-  <ul><li>Organisations we’re legally obliged to share personal information with</li></ul>
+  <ul>
+    <li>Organisations we’re legally obliged to share personal information with</li>
+    <li><strong>Telegram (Telegram Messenger Inc.)</strong>: when you send an enquiry, we send an alert with your name, contact details and message to our own Telegram account. Telegram handles these messages under its own privacy policy, and says that data for accounts registered in the UK is stored in data centres in the Netherlands.</li>
+    <li><strong>GitHub (GitHub, Inc.)</strong>: hosts our website and logs visitors’ IP addresses for security purposes, under GitHub’s own privacy statement.</li>
+    <li><strong>YouTube (Google)</strong>: only if you press play on our demo video. YouTube then receives information such as your IP address, under Google’s privacy policy.</li>
+  </ul>
 </section>
 
 <section id="outside-uk">
@@ -245,6 +274,18 @@ footer a{color:var(--mute);border:0}
     <div><dt>Category of recipient</dt><dd>Artificial intelligence service provider and data processor</dd></div>
     <div><dt>Country the personal information is sent to</dt><dd>United States of America</dd></div>
     <div><dt>How the transfer complies with UK data protection law</dt><dd>Addendum to the EU Standard Contractual Clauses (SCCs)</dd></div>
+  </dl>
+  <dl>
+    <div><dt>Organisation name</dt><dd>GitHub, Inc.</dd></div>
+    <div><dt>Category of recipient</dt><dd>Website hosting provider</dd></div>
+    <div><dt>Country the personal information is sent to</dt><dd>United States of America</dd></div>
+    <div><dt>How the transfer complies with UK data protection law</dt><dd>UK Extension to the EU-US Data Privacy Framework (UK data bridge)</dd></div>
+  </dl>
+  <dl>
+    <div><dt>Organisation name</dt><dd>Telegram Messenger Inc.</dd></div>
+    <div><dt>Category of recipient</dt><dd>Messaging service used for enquiry alerts</dd></div>
+    <div><dt>Country the personal information is sent to</dt><dd>The Netherlands (data centres used for UK accounts, according to Telegram)</dd></div>
+    <div><dt>How the transfer complies with UK data protection law</dt><dd>The country has been assessed as providing adequate protection to data subjects (also known as Adequacy Regulations or UK data bridge)</dd></div>
   </dl>
   <p>Where necessary, our data processors will share personal information outside of the UK. When doing so, they comply with the UK GDPR, making sure appropriate safeguards are in place.</p>
   <p>For further information or to obtain a copy of the appropriate safeguard for any of the transfers below, please contact us using the contact information provided above.</p>

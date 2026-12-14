@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquiry received | KhetiaTech</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A1016">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--line:rgba(102,229,255,.11);--line2:rgba(102,229,255,.24);--cyan:#00D9FF;--ice:#66E5FF;--hi:#00F0FF;--mute:#A1AAB5;--dim:#6B7682;--ease:cubic-bezier(.22,.61,.36,1);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:32px 24px;background:#0A1016;color:#fff;font:400 16px/1.6 Geist,Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
+.box{width:100%;max-width:440px}
+.ok{display:grid;place-items:center;width:44px;height:44px;margin-bottom:20px;border-radius:50%;border:1px solid var(--line2)}
+.ok svg{width:18px;height:18px}
+h1{margin:0;font-size:clamp(26px,5vw,32px);font-weight:600;line-height:1.1;letter-spacing:-.035em}
+ol{display:grid;gap:16px;margin:24px 0 28px;padding:0;list-style:none;counter-reset:s}
+li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);color:var(--mute);font-size:14px}
+li b{display:block;font-weight:500}
+li span{color:var(--mute);font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--cyan);color:#00141b;font-size:15px;font-weight:500;text-decoration:none;transition:transform 200ms var(--ease),background-color 200ms,box-shadow 320ms var(--ease)}
+.btn:hover{background:var(--hi);transform:translateY(-1px);box-shadow:0 8px 28px -10px rgba(0,217,255,.7)}
+.btn svg{width:16px;height:16px}
+.note{margin:20px 0 0;color:var(--dim);font-size:13px}
+.back{margin:14px 0 0;font-size:14px}
+.tl{color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(102,229,255,.35)}
+.tl:hover{color:var(--hi);border-color:var(--hi)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:420px){.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="box">
+  <div class="ok" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.5 3.2 3L13 4.5" stroke="#00D9FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <h1>Your test enquiry is in.</h1>
+  <ol>
+    <li><div><b>Check your inbox</b><span>An automatic reply is on its way. If you can't see it, look in your spam or junk folder.</span></div></li>
+    <li><div><b>Jay has been alerted</b><span>He gets your details on his phone and will reply personally.</span></div></li>
+    <li><div><b>Want to talk now?</b><span>Book a free 15-minute call at a time that suits you.</span></div></li>
+  </ol>
+  <a class="btn" href="https://calendar.app.google/ygqHi9uaoQtHD8H19" target="_blank" rel="noopener">Book a free 15-minute call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11 11 5M6.5 5H11v4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vh"> (opens in a new tab)</span></a>
+  <p class="note">Sent a test before from the same email address? We update your first enquiry instead of replying twice.</p>
+  <p class="back"><a class="tl" href="https://www.khetiatech.com/" target="_top">Go to khetiatech.com</a></p>
+</main>
+</body>
+</html>

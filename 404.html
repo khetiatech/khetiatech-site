@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | KhetiaTech</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--line:rgba(102,229,255,.11);--line2:rgba(102,229,255,.24);--cyan:#00D9FF;--ice:#66E5FF;--hi:#00F0FF;--mute:#A1AAB5;--dim:#6B7682;--pad:clamp(20px,5vw,48px);--ease:cubic-bezier(.22,.61,.36,1);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{position:relative;isolation:isolate;margin:0;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:#000;color:#fff;font:400 17px/1.6 Geist,Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
+.top{display:flex;align-items:center;width:100%;max-width:1120px;height:68px;margin:0 auto;padding:0 var(--pad)}
+.logo{font-weight:600;letter-spacing:-.02em;text-decoration:none}
+main{position:relative;isolation:isolate;flex:1;display:grid;place-items:center;padding:48px var(--pad) 72px;overflow:hidden}
+.glow{position:fixed;z-index:-1;left:-34vw;top:-30vw;width:62vw;height:62vw;max-width:880px;max-height:880px;border-radius:50%;filter:blur(60px);background:radial-gradient(circle,rgba(0,217,255,.26),rgba(0,217,255,.05) 45%,transparent 68%);pointer-events:none}
+@media(max-width:760px){.glow{width:120vw;height:120vw;left:-70vw;top:-60vw}}
+main::after{content:"";position:absolute;z-index:-1;left:8%;top:-10%;width:1px;height:150%;background:linear-gradient(transparent,rgba(102,229,255,.3),transparent);transform:rotate(38deg);transform-origin:top;pointer-events:none}
+.box{max-width:560px;text-align:center}
+.code{margin:0 0 14px;color:var(--dim);font-size:15px}
+h1{margin:0;font-size:clamp(34px,6vw,56px);font-weight:600;line-height:1.05;letter-spacing:-.04em;text-wrap:balance}
+.lead{max-width:30em;margin:18px auto 0;color:var(--mute)}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-size:15px;font-weight:500;text-decoration:none;transition:transform 200ms var(--ease),background-color 200ms,border-color 200ms,box-shadow 320ms var(--ease)}
+.btn-p{background:var(--cyan);color:#00141b}
+.btn-p:hover{background:var(--hi);transform:translateY(-1px);box-shadow:0 8px 28px -10px rgba(0,217,255,.7)}
+.btn-o{border-color:var(--line2);color:#fff}
+.btn-o:hover{border-color:var(--cyan);background:rgba(0,217,255,.06);transform:translateY(-1px)}
+.mail{margin:28px 0 0;color:var(--mute);font-size:15px}
+.tl{color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(102,229,255,.35)}
+.tl:hover{color:var(--hi);border-color:var(--hi)}
+footer{padding:22px var(--pad);border-top:1px solid var(--line);color:var(--dim);font-size:13px;text-align:center}
+@media(max-width:480px){.ctas .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="top"><a class="logo" href="/">KhetiaTech</a></header>
+<main>
+  <div class="box">
+    <p class="code">Error 404</p>
+    <h1>This page doesn't exist.</h1>
+    <p class="lead">The link may be old or mistyped. Everything you need is on the home page.</p>
+    <div class="ctas">
+      <a class="btn btn-p" href="/">Go to the home page</a>
+      <a class="btn btn-o" href="/#contact">Send a test enquiry</a>
+    </div>
+    <p class="mail">Or email <a class="tl" href="mailto:jay@khetiatech.com">jay@khetiatech.com</a></p>
+  </div>
+</main>
+<footer>KhetiaTech Ltd is a company registered in England and Wales. Company number 17465781. Registered office: 20 Wenlock Road, London, England, N1 7GU.</footer>
+</body>
+</html>

@@ -4,105 +4,135 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KhetiaTech | Enquiry automation for UK service businesses</title>
-<meta name="description" content="KhetiaTech builds enquiry automation for UK service businesses: an instant reply to every customer, a phone alert to the right person, and polite follow-ups that stop when they book.">
+<meta name="description" content="KhetiaTech sets up enquiry automation for UK service businesses: your customer gets an instant reply, you get the details on your phone, and follow-ups stop when they book.">
 <link rel="canonical" href="https://www.khetiatech.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.khetiatech.com/">
-<meta property="og:title" content="KhetiaTech | Every enquiry answered in minutes">
-<meta property="og:description" content="Enquiry automation for UK service businesses: instant replies, owner alerts and follow-ups that stop when they book.">
+<meta property="og:title" content="KhetiaTech | Reply to new enquiries while you're on a job">
+<meta property="og:description" content="Your customer gets a reply, you get the details on your phone, and follow-ups stop when they book.">
+<meta property="og:site_name" content="KhetiaTech">
+<meta property="og:image" content="https://www.khetiatech.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reply to new enquiries while you're on a job. KhetiaTech enquiry automation for UK service businesses.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* VOICE: calm, exact, premium. IDEA: a dark room where one line of ice-blue light carries each enquiry to the right person.
-   PICTURE: deep black centre, fine diagonal lines and ice-blue light at the edges; one highlight runs the diagonal on entry, then rests.
-   COLOUR: black and near-black, white text, cool grey support, cyan only for actions and the signature light.
-   TYPE: Geist, one scale (13/15/17/20/28-44/42-76). LAYOUT: 1200px grid, generous section rhythm, one column under 760px. */
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* VOICE: calm, exact, plain-spoken; written for a busy owner, not a technologist.
+   IDEA: one enquiry carried by a fine line of ice-blue light, from the customer to the owner's phone.
+   PICTURE: the real Telegram alert from the recording, directly under the hero; dark canvas, white type, faint diagonal lines.
+   COLOUR: black and near-black, white text, cool grey support; cyan only for the main action, links and active states.
+   TYPE: Geist 400/500/600 at 13/15/17/20, section titles 30-44, hero 40-80. LAYOUT: one 1120px container, left edges aligned; tight inside sections, generous between them. */
 :root{
   --bg:#000;--bg2:#050A0F;--card:#0A1016;--line:rgba(102,229,255,.11);--line2:rgba(102,229,255,.24);
   --cyan:#00D9FF;--ice:#66E5FF;--hi:#00F0FF;--ink:#fff;--mute:#A1AAB5;--dim:#6B7682;
-  --t-xs:13px;--t-sm:15px;--t-md:17px;--t-lg:20px;--t-xl:clamp(28px,3.4vw,44px);--t-2xl:clamp(40px,5.8vw,72px);
-  --max:1200px;--pad:clamp(20px,5vw,48px);--sec:clamp(88px,11vw,152px);--r:14px;
-  --ease:cubic-bezier(.22,.61,.36,1);--fast:220ms;--mid:320ms;
+  --t-xs:13px;--t-sm:15px;--t-md:17px;--t-lg:20px;--t-xl:clamp(30px,3.6vw,44px);--t-2xl:clamp(40px,6.2vw,80px);
+  --max:1120px;--pad:clamp(20px,5vw,48px);--sec:clamp(80px,10vw,136px);--nav:68px;
+  --ease:cubic-bezier(.22,.61,.36,1);--fast:200ms;--mid:320ms;
   color-scheme:dark;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:calc(var(--nav) + 16px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-md)/1.6 Geist,Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
-h2{font-size:var(--t-xl)}h3{font-size:var(--t-lg);letter-spacing:-.02em;line-height:1.25}
-p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
+h2{font-size:var(--t-xl)}
+h3{font-size:var(--t-md);letter-spacing:-.015em;line-height:1.3}
+p,ul,ol{margin:0}
+a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-.sec{padding:var(--sec) 0;position:relative}
-.kicker{font-size:var(--t-sm);color:var(--ice);font-weight:500;margin-bottom:18px;display:block}
-.lead{color:var(--mute);font-size:var(--t-lg);line-height:1.55;max-width:600px}
-.mute{color:var(--mute)}
-:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:500;font-size:var(--t-sm);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform var(--fast) var(--ease),box-shadow var(--mid) var(--ease),background-color var(--fast),border-color var(--fast),color var(--fast)}
+.sec{position:relative;padding:var(--sec) 0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:end;margin-bottom:clamp(36px,4.5vw,56px)}
+.lead{max-width:34em;color:var(--mute);font-size:var(--t-md)}
+.tl{color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(102,229,255,.35);transition:color var(--fast),border-color var(--fast)}
+.tl:hover{color:var(--hi);border-color:var(--hi)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:10px 16px;border-radius:10px;background:var(--cyan);color:#00141b;font-size:var(--t-sm);font-weight:500;text-decoration:none}
+.skip:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-size:var(--t-sm);font-weight:500;text-decoration:none;cursor:pointer;transition:transform var(--fast) var(--ease),box-shadow var(--mid) var(--ease),background-color var(--fast),border-color var(--fast),color var(--fast)}
 .btn-p{background:var(--cyan);color:#00141b}
 .btn-p:hover{background:var(--hi);transform:translateY(-1px);box-shadow:0 8px 28px -10px rgba(0,217,255,.7)}
-.btn-g{border-color:var(--line2);color:var(--ink)}
-.btn-g:hover{border-color:rgba(102,229,255,.6);background:rgba(102,229,255,.05);transform:translateY(-1px)}
-.btn:active{transform:translateY(0);transition-duration:80ms}
+.btn:active{transform:none;transition-duration:80ms}
 .btn svg{width:16px;height:16px;transition:transform var(--fast) var(--ease)}
 .btn:hover svg{transform:translateX(3px)}
-.rv{opacity:0;transform:translateY(14px);transition:opacity 650ms var(--ease),transform 650ms var(--ease)}
-.rv.in{opacity:1;transform:none}
-.no-js .rv{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media(max-width:760px){.head{grid-template-columns:1fr}}
+/* Reveal: everything is visible by default. It only animates where the browser supports scroll-driven animation and motion is welcome. */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  @supports (animation-timeline:view()){
+    .rv{animation-name:rise;animation-duration:1ms;animation-timing-function:var(--ease);animation-fill-mode:both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  }
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body class="no-js">
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
 <!-- NAV -->
 <style>
 .nav{position:fixed;inset:0 0 auto;z-index:50;border-bottom:1px solid transparent;transition:background-color var(--mid),border-color var(--mid)}
-.nav.scrolled,.nav.open{background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.logo{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:var(--t-md)}
-.logo svg{width:26px;height:26px;flex:none}
+.nav.scrolled,.nav.open{background:rgba(0,0,0,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--nav)}
+.logo{font-size:var(--t-md);font-weight:600;letter-spacing:-.02em;text-decoration:none}
 .links{display:flex;align-items:center;gap:28px}
-.links a.l{position:relative;text-decoration:none;color:var(--mute);font-size:var(--t-sm);padding:6px 0;transition:color var(--fast)}
-.links a.l::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform var(--mid) var(--ease)}
-.links a.l:hover,.links a.l:focus-visible{color:var(--ink)}.links a.l:hover::after{transform:scaleX(1)}
-.nav .btn{min-height:40px;padding:0 16px}
-.menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;place-items:center}
-.menu span,.menu span::before,.menu span::after{display:block;width:16px;height:1.5px;background:currentColor;border-radius:2px;transition:transform var(--mid) var(--ease),opacity var(--fast)}
-.menu span{position:relative}.menu span::before,.menu span::after{content:"";position:absolute;left:0}
-.menu span::before{top:-5px}.menu span::after{top:5px}
-.nav.open .menu span{background:transparent}.nav.open .menu span::before{transform:translateY(5px) rotate(45deg)}.nav.open .menu span::after{transform:translateY(-5px) rotate(-45deg)}
+.links .l{position:relative;padding:6px 0;color:var(--mute);font-size:var(--t-sm);text-decoration:none;transition:color var(--fast)}
+.links .l::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform var(--mid) var(--ease)}
+.links .l:hover,.links .l[aria-current]{color:var(--ink)}
+.links .l:hover::after,.links .l[aria-current]::after{transform:scaleX(1)}
+.cta{min-height:40px;padding:0 16px;border-color:var(--line2);color:var(--ink)}
+.cta:hover{border-color:rgba(102,229,255,.6);background:rgba(102,229,255,.06)}
+.nav.past .cta{background:var(--cyan);border-color:var(--cyan);color:#00141b}
+.nav.past .cta:hover{background:var(--hi);border-color:var(--hi)}
+.cta-m,.cta-m .cs{display:none}
+.menu{display:none;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer}
+.menu span,.menu span::before,.menu span::after{display:block;width:16px;height:1.5px;border-radius:2px;background:currentColor;transition:transform var(--mid) var(--ease),background-color var(--fast)}
+.menu span{position:relative}
+.menu span::before,.menu span::after{content:"";position:absolute;left:0}
+.menu span::before{top:-5px}
+.menu span::after{top:5px}
+.nav.open .menu span{background:transparent}
+.nav.open .menu span::before{transform:translateY(5px) rotate(45deg)}
+.nav.open .menu span::after{transform:translateY(-5px) rotate(-45deg)}
 @media(max-width:820px){
   .menu{display:grid}
-  .links{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 24px;background:rgba(0,0,0,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity var(--mid) var(--ease),transform var(--mid) var(--ease),visibility 0s linear var(--mid)}
+  .nav.open{background:#020406}
+  .links{position:absolute;top:var(--nav);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 24px;background:#020406;border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity var(--mid) var(--ease),transform var(--mid) var(--ease),visibility 0s linear var(--mid)}
   .nav.open .links{opacity:1;visibility:visible;transform:none;transition-delay:0s}
-  .links a.l{font-size:var(--t-lg);color:var(--ink);padding:14px 0;border-bottom:1px solid var(--line)}
-  .links a.l::after{display:none}
-  .links .btn{margin-top:18px;min-height:48px}
+  .links .l{padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);font-size:var(--t-lg)}
+  .links .l::after{display:none}
+  .links .l[aria-current]{color:var(--ice)}
+  .cta-d{display:none}
+  .cta-m{display:inline-flex;min-height:40px;margin-left:auto;padding:0 14px;font-size:14px}
 }
+@media(max-width:359px){.cta-m .cl{display:none}.cta-m .cs{display:inline}}
 </style>
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="KhetiaTech, back to top">
-      
-      KhetiaTech
-    </a>
+    <a class="logo" href="#top" aria-label="KhetiaTech, back to top">KhetiaTech</a>
+    <a class="btn cta cta-m" href="#contact"><span class="cl">Send a test enquiry</span><span class="cs">Try it</span></a>
     <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
     <nav class="links" id="links" aria-label="Main">
-      <a class="l" href="#services">What we build</a>
-      <a class="l" href="#how">How it works</a>
       <a class="l" href="#demo">Demo</a>
-      <a class="l" href="#process">Process</a>
-      <a class="btn btn-p" href="#contact">Send a test enquiry</a>
+      <a class="l" href="#how">How it works</a>
+      <a class="l" href="#process">Working with us</a>
+      <a class="l" href="#faq">FAQ</a>
+      <a class="btn cta cta-d" href="#contact">Send a test enquiry</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 <!-- HERO -->
 <style>
-.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:132px 0 104px}
-.hero .bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.hero{position:relative;isolation:isolate;padding:calc(var(--nav) + clamp(56px,8vw,104px)) 0 clamp(40px,5vw,56px)}
+.hero .bg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 .edge{position:absolute;border-radius:50%;filter:blur(60px)}
 .e1{width:62vw;height:62vw;max-width:880px;max-height:880px;left:-34vw;top:-30vw;background:radial-gradient(circle,rgba(0,217,255,.30),rgba(0,217,255,.06) 45%,transparent 68%)}
 .e2{width:52vw;height:52vw;max-width:760px;max-height:760px;right:-30vw;bottom:-30vw;background:radial-gradient(circle,rgba(102,229,255,.24),rgba(0,217,255,.05) 45%,transparent 68%)}
@@ -114,26 +144,34 @@ p{margin:0}a{color:inherit}
 .lines .run.r{animation-delay:.75s}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes run{0%{opacity:0;stroke-dashoffset:.07}10%{opacity:1}85%{opacity:1}100%{opacity:0;stroke-dashoffset:-1}}
+@media(prefers-reduced-motion:reduce){.lines .sig{stroke-dashoffset:0}}
 .lines.m{display:none}
 .vign{position:absolute;inset:0;background:radial-gradient(ellipse 58% 52% at 50% 50%,#000 30%,transparent 100%)}
-.hero-c{position:relative;text-align:center;max-width:960px;margin:0 auto;padding:0 var(--pad)}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid var(--line2);border-radius:999px;font-size:var(--t-xs);color:var(--mute);background:rgba(5,10,15,.7)}
-.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
-.hero h1{font-size:var(--t-2xl);letter-spacing:-.045em;line-height:1.02;margin:26px auto 24px;max-width:18ch}
-.hero .lead{margin:0 auto;text-align:center;max-width:640px}
-.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
-.stack{margin-top:34px;font-size:var(--t-xs);color:var(--dim)}
-.stack b{color:var(--mute);font-weight:500}
+.hero-c{position:relative;max-width:960px;margin:0 auto;padding:0 var(--pad);text-align:center}
+.hero h1{margin:0 auto;font-size:var(--t-2xl);letter-spacing:-.045em;line-height:1.02}
+.sub{max-width:36em;margin:24px auto 0;color:var(--mute);font-size:var(--t-lg);line-height:1.55}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;margin-top:36px}
+.pl{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 4px;border-radius:999px;color:var(--ink);font-size:var(--t-sm);font-weight:500;text-decoration:none}
+.pl-i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);transition:border-color var(--fast),background-color var(--fast)}
+.pl-i svg{width:11px;height:11px;margin-left:2px}
+.pl .t{border-bottom:1px solid transparent;transition:border-color var(--fast)}
+.pl:hover .pl-i{border-color:var(--cyan);background:rgba(0,217,255,.1)}
+.pl:hover .t{border-color:rgba(255,255,255,.45)}
+.who{margin-top:28px;color:var(--mute);font-size:var(--t-sm)}
+.hero br.m{display:none}
 @media(max-width:760px){
-  .hero{padding:116px 0 84px;min-height:auto}
-  .e1{width:120vw;height:120vw;left:-70vw;top:-60vw}
-  .e2{width:110vw;height:110vw;right:-70vw;bottom:-55vw}
-  .lines.d{display:none}.lines.m{display:block}
-  .e1{background:radial-gradient(circle,rgba(0,217,255,.42),rgba(0,217,255,.08) 45%,transparent 68%)}
-  .e2{background:radial-gradient(circle,rgba(102,229,255,.34),rgba(0,217,255,.07) 45%,transparent 68%)}
+  .hero{padding-top:calc(var(--nav) + 48px)}
+  .e1{width:120vw;height:120vw;left:-70vw;top:-60vw;background:radial-gradient(circle,rgba(0,217,255,.42),rgba(0,217,255,.08) 45%,transparent 68%)}
+  .e2{width:110vw;height:110vw;right:-70vw;bottom:-55vw;background:radial-gradient(circle,rgba(102,229,255,.34),rgba(0,217,255,.07) 45%,transparent 68%)}
+  .lines.d{display:none}
+  .lines.m{display:block}
   .vign{background:radial-gradient(ellipse 80% 42% at 50% 46%,rgba(0,0,0,.85) 30%,transparent 100%)}
-  .hero h1{max-width:none;font-size:clamp(36px,10.4vw,44px)}
+  .hero h1{font-size:clamp(36px,10.6vw,46px)}
+  .sub{margin-top:20px;font-size:var(--t-md);text-wrap:pretty}
+  .hero br.m{display:revert}
+  .ctas{flex-direction:column;gap:8px;margin-top:28px}
   .ctas .btn{width:100%;max-width:340px}
+  .who{max-width:30em;margin:20px auto 0}
 }
 </style>
 <section class="hero" id="top">
@@ -172,176 +210,188 @@ p{margin:0}a{color:inherit}
     <div class="vign"></div>
   </div>
   <div class="hero-c">
-    <h1>Every enquiry answered in minutes, even when you're on a job.</h1>
-    <p class="lead">KhetiaTech builds systems that reply to new customers instantly, alert the right person on their phone, and send polite follow-ups until the customer books.</p>
+    <h1>Reply to new enquiries while you're on a job.</h1>
+    <p class="sub">Your customer gets a reply,<br class="m"> you get the details on your phone,<br> and follow-ups stop when they book.</p>
     <div class="ctas">
       <a class="btn btn-p" href="#contact">Send a test enquiry <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="btn btn-g" href="#how">See how an enquiry moves</a>
+      <a class="pl" href="#demo"><span class="pl-i" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 1.8v8.4L10 6z" fill="currentColor"/></svg></span><span class="t">Watch the 2-minute demo</span></a>
     </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<style>
-.svc-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:end;margin-bottom:clamp(48px,6vw,72px)}
-.svc-head .lead{font-size:var(--t-md)}
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
-.svc article{position:relative;padding:36px 40px 40px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:20px;align-items:start}
-.svc article:nth-child(2n){padding:36px 0 40px 40px;border-left:1px solid var(--line)}
-.ico{width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);display:grid;place-items:center;background:rgba(0,217,255,.04);transition:border-color var(--mid),transform var(--mid) var(--ease)}
-.ico svg{width:21px;height:21px;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.svc article:last-child:nth-child(odd){grid-column:1/-1;padding-right:0}
-.svc article:hover .ico{border-color:rgba(0,217,255,.7);transform:translateY(-2px)}
-.svc h3{margin:9px 0 10px}
-.svc p{color:var(--mute);font-size:var(--t-sm);line-height:1.65}
-.fit{margin-top:36px;color:var(--mute);font-size:var(--t-sm)}
-.fit b{color:var(--ink);font-weight:500}
-@media(max-width:860px){.svc-head{grid-template-columns:1fr}.svc{grid-template-columns:1fr}.svc article,.svc article:nth-child(2n){padding:30px 0;border-left:0}}
-</style>
-<section class="sec" id="services">
-  <div class="wrap">
-    <div class="svc-head">
-      <div class="rv"><span class="kicker">What we build</span><h2>One system that handles enquiries from first message to booking.</h2></div>
-      <p class="lead rv">We set it up around how your business already works, test it with you, and keep it running quietly in the background.</p>
-    </div>
-    <div class="svc" id="svc"></div>
-    <p class="fit rv">Designed for owner-managed UK businesses handling roughly <b>10 to 100 enquiries a month</b>, such as clinics and local service firms.</p>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<style>
-.how{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.how-head{max-width:720px;margin-bottom:clamp(48px,6vw,72px)}
-.how-head .lead{margin-top:18px;font-size:var(--t-md)}
-.tag{display:inline-block;font-size:var(--t-xs);color:var(--ice);border:1px solid var(--line2);border-radius:999px;padding:4px 11px;margin-bottom:18px}
-.flowbox{position:relative}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
-.flowbox::before{content:"";position:absolute;left:0;right:0;top:15px;height:1px;background:var(--line)}
-.flowbox .beam{position:absolute;left:0;right:0;top:15px;height:1px;background:linear-gradient(90deg,var(--cyan),var(--ice));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease);box-shadow:0 0 10px rgba(0,217,255,.7)}
-.flowbox.in .beam{transform:scaleX(1)}
-.flow li{position:relative;padding-top:46px}
-.flow .dot{position:absolute;top:8px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg2);border:1px solid var(--line2);transition:border-color 400ms,background-color 400ms,box-shadow 400ms}
-.flowbox.in .dot{border-color:var(--cyan);background:#00222b;box-shadow:0 0 0 4px rgba(0,217,255,.08)}
-.flow li:nth-child(2) .dot{transition-delay:.25s}.flow li:nth-child(3) .dot{transition-delay:.5s}.flow li:nth-child(4) .dot{transition-delay:.75s}.flow li:nth-child(5) .dot{transition-delay:1s}.flow li:nth-child(6) .dot{transition-delay:1.25s}
-.when{font-size:var(--t-xs);color:var(--ice);font-variant-numeric:tabular-nums;white-space:nowrap}
-.flow h3{font-size:var(--t-md);margin:8px 0 8px;line-height:1.3}
-.flow p{font-size:var(--t-sm);color:var(--mute);line-height:1.6}
-.note{margin-top:44px;font-size:var(--t-xs);color:var(--dim)}
-@media(max-width:1000px){
-  .flow{grid-template-columns:1fr;gap:0;padding-left:34px}
-  .flowbox::before,.flowbox .beam{left:7px;right:auto;top:8px;bottom:40px;width:1px;height:auto}
-  .flowbox .beam{transform:scaleY(0);transform-origin:top;background:linear-gradient(var(--cyan),var(--ice))}
-  .flowbox.in .beam{transform:scaleY(1)}
-  .flow li{padding:0 0 32px}
-  .flow .dot{left:-34px;top:2px}
-}
-</style>
-<section class="sec how" id="how">
-  <div class="wrap">
-    <div class="how-head rv">
-      <span class="tag">Example workflow</span>
-      <h2>How an enquiry moves through the system.</h2>
-      <p class="lead">Here's a typical enquiry for a clinic, from the moment it's sent to the moment it's booked.</p>
-    </div>
-    <div class="flowbox" id="flowbox"><span class="beam" aria-hidden="true"></span><ol class="flow" id="flow"></ol></div>
-    <p class="note">Illustrative example. Names, timings, channels and wording are set up for each business.</p>
+    <p class="who">Built for owner-run UK service businesses,<br class="m"> such as clinics and installers.</p>
   </div>
 </section>
 
 <!-- DEMO -->
 <style>
-.demo-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,56px)}
-.frame{position:relative;border-radius:18px;padding:1px;background:linear-gradient(145deg,rgba(0,217,255,.5),rgba(102,229,255,.08) 30%,rgba(102,229,255,.06) 70%,rgba(102,229,255,.35))}
-.player{position:relative;aspect-ratio:16/9;border-radius:17px;overflow:hidden;background:#04080b}
-.player button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center}
-.player img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity var(--mid),transform 700ms var(--ease)}
-.player button:hover img{opacity:1;transform:scale(1.012)}
-.player button:focus-visible{outline:2px solid var(--ice);outline-offset:-6px;border-radius:17px}
-.play{position:relative;display:inline-flex;align-items:center;gap:12px;padding:14px 22px 14px 16px;border-radius:999px;background:rgba(0,0,0,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(102,229,255,.5);font-size:var(--t-sm);font-weight:500;transition:transform var(--fast) var(--ease),border-color var(--fast)}
-.play i{width:34px;height:34px;border-radius:50%;background:var(--cyan);display:grid;place-items:center}
-.play svg{width:14px;height:14px;margin-left:2px}
-.player button:hover .play{transform:translateY(-1px);border-color:var(--ice)}
-.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media(max-width:860px){.demo-head{grid-template-columns:1fr}}
+.demo{position:relative;padding-bottom:clamp(72px,9vw,120px)}
+.player{position:relative;display:block;overflow:hidden;border-radius:18px;border:1px solid var(--line2);background:#04080b;color:var(--ink);text-decoration:none;box-shadow:0 40px 120px -70px rgba(0,217,255,.45)}
+.shot{position:relative;display:block;aspect-ratio:16/9}
+.shot img,.shot iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.shot img{object-fit:cover;filter:brightness(.93) saturate(.92);transition:filter var(--mid),transform 700ms var(--ease)}
+a.player:hover .shot img{filter:none;transform:scale(1.008)}
+.pp{position:absolute;left:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);display:inline-flex;align-items:center;gap:12px;padding:7px 18px 7px 7px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.74);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:var(--t-sm);font-weight:500;transition:transform var(--fast) var(--ease),border-color var(--fast)}
+.pp-i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--cyan);transition:background-color var(--fast)}
+.pp-i svg{width:14px;height:14px;margin-left:2px}
+.pp-d{padding-left:12px;border-left:1px solid rgba(255,255,255,.2);color:var(--mute);font-variant-numeric:tabular-nums}
+a.player:hover .pp{transform:translateY(-2px);border-color:rgba(102,229,255,.55)}
+a.player:hover .pp-i{background:var(--hi)}
+a.player:focus-visible{outline:2px solid var(--ice);outline-offset:4px;border-radius:18px}
+.cap{margin-top:16px;color:var(--mute);font-size:var(--t-sm)}
+.yt{margin-top:6px;color:var(--dim);font-size:var(--t-xs)}
+@media(max-width:600px){
+  .player{border-radius:14px}
+  .pp{position:static;display:flex;width:100%;padding:10px 16px 10px 10px;border:0;border-top:1px solid var(--line2);border-radius:0;background:#071017;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .pp-d{margin-left:auto}
+  a.player:hover .pp{transform:none}
+}
 </style>
-<section class="sec" id="demo">
+<section class="demo" id="demo" aria-labelledby="demo-t">
   <div class="wrap">
-    <div class="demo-head">
-      <div class="rv"><span class="kicker">Demo</span><h2>Watch the real system handle an enquiry.</h2></div>
-      <p class="lead rv" style="font-size:var(--t-md)">A two-minute walkthrough: the form is submitted, the customer gets a reply straight away, and the owner gets an alert they can act on in one tap.</p>
-    </div>
-    <div class="frame rv">
-      <div class="player" id="player">
-        <button type="button" id="playBtn" aria-label="Play the two-minute KhetiaTech demo video">
-          <img src="https://i.ytimg.com/vi/s70BAgpoK-U/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/s70BAgpoK-U/hqdefault.jpg'">
-          <span class="play"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="#00141b"/></svg></i>Play demo · 2 min</span>
-        </button>
-      </div>
-    </div>
+    <h2 class="vh" id="demo-t">Demo video</h2>
+    <a class="player" id="player" href="https://youtu.be/s70BAgpoK-U" target="_blank" rel="noopener">
+      <span class="shot">
+        <picture>
+          <source media="(max-width:600px)" srcset="assets/demo-cover-mobile.jpg" width="960" height="540">
+          <img src="assets/demo-cover.jpg" width="1600" height="900" alt="">
+        </picture>
+      </span>
+      <span class="pp"><span class="pp-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#00141b"/></svg></span><span>Play the walkthrough</span><span class="pp-d" aria-hidden="true">2:22</span><span class="vh">, 2 minutes 22 seconds</span></span>
+    </a>
+    <p class="cap rv">A screen recording of the live system, from the customer's first message to the last follow-up.</p>
+    <p class="yt">Pressing play loads the video from YouTube, which may store data on your device. <a class="tl" href="/privacy.html#website">Privacy notice</a></p>
   </div>
 </section>
 
-<!-- PROCESS -->
+<!-- WHAT HAPPENS -->
 <style>
-.proc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px 72px;align-items:start}
-.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
-.steps .n{font-size:var(--t-sm);color:var(--ice);font-variant-numeric:tabular-nums;padding-top:3px}
-.steps h3{font-size:var(--t-lg);margin-bottom:8px}
-.steps p{color:var(--mute);font-size:var(--t-sm);line-height:1.65}
+.how{background:var(--bg2);border-block:1px solid var(--line)}
+.anchor{position:absolute;top:0}
+.four{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 32px}
+.four li{padding-top:24px;border-top:1px solid var(--line2)}
+.four svg{display:block;width:22px;height:22px;margin-bottom:16px;fill:none;stroke:#DCE3EA;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.four h3{margin-bottom:8px}
+.four p{color:var(--mute);font-size:var(--t-sm);line-height:1.6}
+.note{margin-top:clamp(36px,4.5vw,56px);color:var(--mute);font-size:var(--t-sm)}
+@media(max-width:1000px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.four{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="sec how" id="how">
+  <span class="anchor" id="services" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="head rv">
+      <h2>What happens to every enquiry.</h2>
+      <p class="lead">Once a customer presses send, it all runs on its own. Your part is calling them back.</p>
+    </div>
+    <ul class="four">
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><h3>An instant reply</h3><p>Your customer gets an email straight away, saying when you'll be in touch, with a link to book.</p></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/><path d="M10 8h4"/></svg><h3>The details on your phone</h3><p>Their name, number and message arrive on Telegram, with one-tap buttons: I've called, Not interested, Stop contact.</p></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/></svg><h3>Follow-ups that stop themselves</h3><p>If they haven't booked, up to two polite follow-ups go out. They stop when the customer books through your link or replies STOP.</p></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg><h3>Nothing slips through</h3><p>You get a reminder if an enquiry is still waiting, and a daily list of anything unanswered.</p></li>
+    </ul>
+    <p class="note rv">Every enquiry is logged in a Google Sheet too, with phone numbers tidied and repeat enquiries merged.</p>
+  </div>
+</section>
+
+<!-- WORKING WITH US -->
+<style>
+.proc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:start}
+.proc .lead{margin-top:16px}
+.steps{list-style:none;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:24px 0;border-bottom:1px solid var(--line)}
+.steps .n{padding-top:1px;color:var(--dim);font-size:var(--t-sm);font-variant-numeric:tabular-nums}
+.steps h3{margin-bottom:6px}
+.steps p{color:var(--mute);font-size:var(--t-sm);line-height:1.6}
 @media(max-width:860px){.proc{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="process" style="padding-top:0">
+<section class="sec" id="process">
   <div class="wrap proc">
-    <div class="rv"><span class="kicker">Process</span><h2>From first call to live system.</h2><p class="lead" style="margin-top:18px;font-size:var(--t-md)">You stay in control at every step. Nothing goes live until you've seen it work with your own test enquiries.</p></div>
+    <div class="rv">
+      <h2>From first call to live system.</h2>
+      <p class="lead">Suited to owner-run businesses with around 10 to 100 enquiries a month. Nothing goes live until you've seen it work with your own test enquiries.</p>
+    </div>
     <ol class="steps rv">
-      <li><span class="n">Step 1</span><div><h3>Map how enquiries reach you</h3><p>A short call to see your form, inbox and calendar, who should be alerted, and how you like to reply.</p></div></li>
-      <li><span class="n">Step 2</span><div><h3>Build and test together</h3><p>We build the workflow in n8n around your tools and run test enquiries with you until every message reads right.</p></div></li>
-      <li><span class="n">Step 3</span><div><h3>Go live</h3><p>New enquiries get an instant reply, you get the alerts and the daily summary, and we're a message away for changes.</p></div></li>
+      <li><span class="n">1</span><div><h3>Map how enquiries reach you</h3><p>A short call about your form, inbox and calendar, and who should get the alerts.</p></div></li>
+      <li><span class="n">2</span><div><h3>Build and test together</h3><p>We set it up around your tools and test it with you until every message reads right.</p></div></li>
+      <li><span class="n">3</span><div><h3>Go live</h3><p>Customers get replies straight away, you get the alerts, and we're a message away for changes.</p></div></li>
     </ol>
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- FAQ -->
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px 64px;align-items:start}
+.faq .lead{margin-top:16px}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:16px 0;cursor:pointer;list-style:none;font-size:var(--t-md);font-weight:500;letter-spacing:-.01em;border-radius:6px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:12px;height:12px;background:linear-gradient(var(--mute),var(--mute)) center/12px 1.5px no-repeat,linear-gradient(var(--mute),var(--mute)) center/1.5px 12px no-repeat;transition:transform var(--mid) var(--ease)}
+.qa summary:hover::after{background:linear-gradient(var(--cyan),var(--cyan)) center/12px 1.5px no-repeat,linear-gradient(var(--cyan),var(--cyan)) center/1.5px 12px no-repeat}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa details p{max-width:38em;margin:-4px 0 20px;color:var(--mute);font-size:var(--t-sm);line-height:1.65}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div class="rv">
+      <h2>Questions owners ask.</h2>
+      <p class="lead">Straight answers. If yours isn't here, ask it on a free 15-minute call.</p>
+    </div>
+    <div class="qa rv">
+      <details><summary>What does it cost?</summary><p>Every business is different, so it starts with a free 15-minute call. You get a fixed quote, with the scope and timeline agreed, before you pay anything.</p></details>
+      <details><summary>How long does setup take?</summary><p>About two weeks from our first call to going live. Nothing goes live until you've seen it work with your own test enquiries.</p></details>
+      <details><summary>Where is my customers' data kept?</summary><p>In your own accounts. The enquiry log is a Google Sheet in your account, and replies go from your own inbox.</p></details>
+      <details><summary>What happens outside working hours?</summary><p>The instant reply tells the customer when to expect you, for example by 9am on the next working day, and the alert waits on your phone.</p></details>
+      <details><summary>Can I pause it, or stop someone being contacted?</summary><p>Yes. One setting pauses everything, for example while you're on holiday. If a customer replies STOP, or you tap Stop contact, they won't be contacted again.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- TRY IT -->
 <style>
 .contact{background:var(--bg2);border-top:1px solid var(--line);overflow:hidden}
-.contact::before{content:"";position:absolute;left:-12%;top:-30%;width:52%;height:90%;background:radial-gradient(circle,rgba(0,217,255,.10),transparent 62%);pointer-events:none}
-.contact::after{content:"";position:absolute;left:50%;top:-1px;width:min(520px,60%);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
-.ct{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px 72px;align-items:start}
-.ct .intro{position:sticky;top:104px}
-.ct .lead{margin-top:18px;font-size:var(--t-md)}
-.what{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:16px}
-.what li{display:grid;grid-template-columns:28px 1fr;gap:12px;color:var(--mute);font-size:var(--t-sm);line-height:1.55}
-.what b{display:block;color:var(--ink);font-weight:500;font-size:var(--t-md);margin-bottom:2px}
-.what svg{width:20px;height:20px;margin-top:3px;fill:none;stroke:var(--cyan);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.alt{margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:var(--t-sm);color:var(--mute)}
-.alt a{color:var(--ice);text-decoration:none;border-bottom:1px solid rgba(102,229,255,.35);transition:border-color var(--fast)}
-.alt a:hover{border-color:var(--ice)}
-.formcard{border-radius:18px;border:1px solid var(--line2);background:var(--card);padding:8px;box-shadow:0 30px 80px -50px rgba(0,217,255,.45)}
+.contact::before{content:"";position:absolute;left:-260px;top:-300px;width:780px;height:780px;background:radial-gradient(closest-side,rgba(0,217,255,.09),transparent);pointer-events:none}
+.contact::after{content:"";position:absolute;left:2%;top:0;width:1px;height:150%;background:linear-gradient(transparent,rgba(102,229,255,.22),transparent);transform:rotate(38deg);transform-origin:top;pointer-events:none}
+.ct{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"intro form" "more form";grid-template-rows:auto 1fr;gap:0 64px}
+.ct-intro{grid-area:intro}
+.ct-form{grid-area:form}
+.ct-more{grid-area:more;align-self:start;display:grid;gap:10px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:var(--t-sm)}
+.ct .lead{margin-top:16px;color:var(--ink);font-size:var(--t-lg);line-height:1.5}
+.hint{margin-top:12px;color:var(--mute);font-size:var(--t-sm)}
+.talk{display:grid;justify-items:start;gap:12px;padding-bottom:22px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.talk p{color:var(--ink);font-size:var(--t-md)}
+.btn-o{border-color:var(--line2);background:transparent;color:var(--ink)}
+.btn-o:hover{border-color:var(--cyan);background:rgba(0,217,255,.06);transform:translateY(-1px)}
+.btn-o:hover svg{transform:translate(2px,-2px)}
+.by{padding-bottom:12px;margin-bottom:4px;border-bottom:1px solid var(--line)}
+.by-n{color:var(--ink);font-weight:500}
+.formcard{display:block;border-radius:18px;border:1px solid var(--line2);background:var(--card);padding:8px;box-shadow:0 30px 80px -56px rgba(0,217,255,.5)}
 .formcard iframe{display:block;width:100%;height:720px;border:0;border-radius:12px;background:var(--card)}
-.formnote{margin-top:14px;font-size:var(--t-xs);color:var(--dim);text-align:center}
-.formnote a{color:var(--mute)}
-@media(max-width:900px){.ct{grid-template-columns:1fr}.ct .intro{position:static}}
-@media(max-width:600px){.formcard iframe{height:800px}}
+.formnote{margin-top:12px;color:var(--mute);font-size:var(--t-xs);text-align:center}
+@media(max-width:900px){.ct{grid-template-columns:1fr;grid-template-areas:"intro" "form" "more";grid-template-rows:auto}.ct-form{margin-top:32px}}
+@media(max-width:600px){.formcard{padding:6px}}
 </style>
 <section class="sec contact" id="contact">
   <div class="wrap ct">
-    <div class="intro rv">
-      <span class="kicker">Enquire</span>
-      <h2>Send a test enquiry and see it work.</h2>
-      <p class="lead">This form runs on the same kind of system we build for clients. Use a real email address you can check.</p>
-      <ul class="what">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span><b>You get an automatic reply</b>Sent to your inbox within minutes of submitting.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><span><b>Jay gets an alert</b>And replies personally about your business.</span></li>
-      </ul>
-      <p class="alt">Prefer email? Write to <a href="mailto:jay@khetiatech.com">jay@khetiatech.com</a></p>
+    <div class="ct-intro rv">
+      <h2>Try it as your customer would.</h2>
+      <p class="lead">You'll receive an automatic email, and Jay will get an alert so he can reply personally.</p>
+      <p class="hint">Use an email address you can check.</p>
     </div>
-    <div class="rv">
-      <div class="formcard">
-        <iframe src="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" title="KhetiaTech enquiry form" loading="lazy"></iframe>
+    <div class="ct-form">
+      <div class="formcard"><iframe src="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" title="KhetiaTech enquiry form" loading="lazy"></iframe></div>
+      <p class="formnote">Form not loading? <a class="tl" href="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+    </div>
+    <div class="ct-more rv">
+      <div class="talk">
+        <p>Rather talk it through first?</p>
+        <a class="btn btn-o" href="https://calendar.app.google/ygqHi9uaoQtHD8H19" target="_blank" rel="noopener">Book a free 15-minute call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11 11 5M6.5 5H11v4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vh"> (opens in a new tab)</span></a>
       </div>
-      <p class="formnote">Form not showing? <a href="https://n8n-twxt.srv1867130.hstgr.cloud/form/4eedbab3-6696-4a5c-a219-d1efbfddb7f0" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+      <div class="by">
+        <p class="by-n">Jay Khetia</p>
+        <p>Founder and Automation Consultant, KhetiaTech Ltd. <a class="tl" href="https://www.linkedin.com/in/jaykhetia/" target="_blank" rel="noopener">LinkedIn<span class="vh"> (opens in a new tab)</span></a></p>
+      </div>
+      <p>Prefer email? <a class="tl" href="mailto:jay@khetiatech.com">jay@khetiatech.com</a></p>
+      <p>See how we handle your details in our <a class="tl" href="/privacy.html">privacy notice</a>.</p>
     </div>
   </div>
 </section>
@@ -349,14 +399,17 @@ p{margin:0}a{color:inherit}
 
 <!-- FOOTER -->
 <style>
-footer{border-top:1px solid var(--line);padding:56px 0 36px;font-size:var(--t-sm)}
+footer{padding:56px 0 36px;border-top:1px solid var(--line);font-size:var(--t-sm)}
 .foot{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,.6fr));gap:32px}
-.foot p{color:var(--mute);max-width:380px;margin-top:14px}
-.foot h4{margin:0 0 14px;font-size:var(--t-xs);font-weight:500;color:var(--dim)}
-.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.foot p{max-width:380px;margin-top:14px;color:var(--mute)}
+.foot .fh{margin:0 0 14px;color:var(--dim);font-size:var(--t-xs);font-weight:500}
+.foot ul{list-style:none;padding:0;display:grid;gap:10px}
 .foot ul a{color:var(--mute);text-decoration:none;transition:color var(--fast)}
 .foot ul a:hover{color:var(--ink)}
-.legal{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:var(--t-xs);color:var(--dim)}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:var(--t-xs)}
+.stats{margin-top:12px;color:var(--dim);font-size:var(--t-xs)}
+.linkbtn{padding:0;border:0;border-bottom:1px solid rgba(102,229,255,.35);background:none;color:var(--ice);font:inherit;cursor:pointer}
+.linkbtn:hover{color:var(--hi);border-color:var(--hi)}
 @media(max-width:700px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
 </style>
 <footer>
@@ -364,14 +417,14 @@ footer{border-top:1px solid var(--line);padding:56px 0 36px;font-size:var(--t-sm
     <div class="foot">
       <div>
         <a class="logo" href="#top">KhetiaTech</a>
-        <p>Enquiry automation for UK service businesses: instant replies, owner alerts and follow-ups that stop when the customer books.</p>
+        <p>Enquiry automation for UK service businesses: instant replies, the details on your phone, and follow-ups that stop when the customer books.</p>
       </div>
       <div>
-        <h4>Site</h4>
-        <ul><li><a href="#services">What we build</a></li><li><a href="#how">How it works</a></li><li><a href="#demo">Demo</a></li><li><a href="#process">Process</a></li></ul>
+        <p class="fh">Site</p>
+        <ul><li><a href="#demo">Demo</a></li><li><a href="#how">How it works</a></li><li><a href="#process">Working with us</a></li><li><a href="#faq">FAQ</a></li></ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <p class="fh">Contact</p>
         <ul><li><a href="#contact">Send a test enquiry</a></li><li><a href="mailto:jay@khetiatech.com">jay@khetiatech.com</a></li><li><a href="/privacy.html">Privacy notice</a></li></ul>
       </div>
     </div>
@@ -379,57 +432,58 @@ footer{border-top:1px solid var(--line);padding:56px 0 36px;font-size:var(--t-sm
       <span>KhetiaTech Ltd is a company registered in England and Wales. Company number 17465781. Registered office: 20 Wenlock Road, London, England, N1 7GU.</span>
       <span>© <span id="yr">2026</span> KhetiaTech Ltd</span>
     </div>
+    <p class="stats" id="stats" hidden>Visit statistics are <span id="statsState">on</span>. <button class="linkbtn" id="statsBtn" type="button">Turn off</button> · <a class="tl" href="/privacy.html#website">What we count</a></p>
   </div>
 </footer>
 
 <script>
 {
-  document.body.classList.remove('no-js');
-  var I={
-    form:'<path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/>',
-    reply:'<path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>',
-    alert:'<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/><path d="M10 8h4"/>',
-    follow:'<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>',
-    cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="m9 15 2 2 4-4"/>',
-    list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/>'
-  };
-  var svc=[
-    ['form','Capture and tidy every enquiry','Website enquiries land in one place. UK phone numbers are checked and duplicates are merged, so you see one clean record per person.'],
-    ['reply','Instant reply to the customer','A friendly email or text goes out straight away with your booking link, so they hear from you before they try someone else.'],
-    ['alert','A phone alert to the right person','The details arrive on your phone through Telegram, with one-tap buttons to mark the enquiry as called or booked.'],
-    ['follow','Follow-ups that stop at the right time','If there is no booking, up to two polite follow-ups go out. They stop when a booking appears in Google Calendar or the customer replies STOP.'],
-    ['list','A daily list of anything unanswered','One short summary each day shows which enquiries still need a reply, so nothing slips through.']
-  ];
-  document.getElementById('svc').innerHTML=svc.map(function(s){return '<article class="rv"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+I[s[0]]+'</svg></span><div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div></article>'}).join('');
-  var flow=[
-    ['09:14','Enquiry sent','Sarah asks your clinic about a physio appointment through the website form.'],
-    ['09:14','Instant reply','She gets a friendly email straight away with your booking link.'],
-    ['09:14','Owner alerted','You get a Telegram alert with her name, number and message, plus Called and Booked buttons.'],
-    ['Next day','Follow-up 1','No booking yet, so a short, polite reminder goes out automatically.'],
-    ['Day 3','Booked','Sarah books through the link. Every remaining follow-up stops on its own.'],
-    ['18:00 daily','Daily summary','Anything still unanswered is listed for you, so nothing is missed.']
-  ];
-  var fl=document.getElementById('flow'),fb=document.getElementById('flowbox');
-  fl.insertAdjacentHTML('beforeend',flow.map(function(f){return '<li><span class="dot" aria-hidden="true"></span><span class="when">'+f[0]+'</span><h3>'+f[1]+'</h3><p>'+f[2]+'</p></li>'}).join(''));
-  document.getElementById('yr').textContent=new Date().getFullYear();
-
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-  var fo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fb.classList.add('in');fo.disconnect()}})},{threshold:.3});
-  fo.observe(fb);
-
   var nav=document.getElementById('nav'),btn=document.getElementById('menuBtn'),links=document.getElementById('links');
   function setMenu(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.setAttribute('aria-label',open?'Close menu':'Open menu')}
   btn.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
   links.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  document.addEventListener('click',function(e){if(nav.classList.contains('open')&&!nav.contains(e.target))setMenu(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);btn.focus()}});
-  var ticking=false;
-  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){nav.classList.toggle('scrolled',scrollY>16);ticking=false})}},{passive:true});
-  nav.classList.toggle('scrolled',scrollY>16);
 
-  document.getElementById('playBtn').addEventListener('click',function(){
-    document.getElementById('player').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/s70BAgpoK-U?autoplay=1&rel=0&modestbranding=1" title="KhetiaTech two-minute demo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  var byId={},secs=[],heroCta=document.querySelector('.hero .btn-p'),ticking=false;
+  links.querySelectorAll('a.l').forEach(function(a){var id=a.getAttribute('href').slice(1),s=document.getElementById(id);if(s){byId[id]=a;secs.push(s)}});
+  function onScroll(){
+    nav.classList.toggle('scrolled',scrollY>16);
+    nav.classList.toggle('past',heroCta.getBoundingClientRect().bottom<nav.offsetHeight);
+    var mid=innerHeight*.45,cur='';
+    secs.forEach(function(s){var r=s.getBoundingClientRect();if(r.top<=mid&&r.bottom>mid)cur=s.id});
+    for(var k in byId){if(k===cur)byId[k].setAttribute('aria-current','true');else byId[k].removeAttribute('aria-current')}
+    ticking=false;
+  }
+  function queue(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}}
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',queue);
+  onScroll();
+
+  var player=document.getElementById('player');
+  player.addEventListener('click',function(e){
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    var box=document.createElement('div');
+    box.className='player';
+    box.innerHTML='<span class="shot"><iframe src="https://www.youtube-nocookie.com/embed/s70BAgpoK-U?autoplay=1&rel=0&playsinline=1" title="KhetiaTech walkthrough video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></span>';
+    player.replaceWith(box);
+    box.querySelector('iframe').focus();
   });
+
+  var STATS_TOKEN=''; /* Cloudflare Web Analytics site token, added at go-live */
+  var statsBox=document.getElementById('stats'),statsState=document.getElementById('statsState'),statsBtn=document.getElementById('statsBtn');
+  function statsOff(){try{return localStorage.getItem('kt-stats')==='off'}catch(e){return false}}
+  function gpc(){return navigator.globalPrivacyControl===true}
+  if(STATS_TOKEN){
+    statsBox.hidden=false;
+    var paintStats=function(){statsState.textContent=gpc()?'off, because your browser asks sites not to track':(statsOff()?'off in this browser':'on');statsBtn.textContent=statsOff()?'Turn on':'Turn off';statsBtn.hidden=gpc()};
+    paintStats();
+    statsBtn.addEventListener('click',function(){try{if(statsOff())localStorage.removeItem('kt-stats');else localStorage.setItem('kt-stats','off')}catch(e){}paintStats()});
+    if(!statsOff()&&!gpc()){var cf=document.createElement('script');cf.defer=true;cf.src='https://static.cloudflareinsights.com/beacon.min.js';cf.setAttribute('data-cf-beacon',JSON.stringify({token:STATS_TOKEN}));document.head.appendChild(cf)}
+  }
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
 </body>
